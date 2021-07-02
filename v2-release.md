@@ -1,0 +1,7 @@
+List of _planned_ breaking changes/features for the v2 release of iTwinUI-react:
+
+- **Rename `UserIcon` → `Avatar`**.
+Also, it can be used not only for user icons, but also to display images of product. It's basically a circular container for any kind of image. https://csslayout.io/patterns/avatar/
+
+- **`HorizontalTabs`**.
+Here we need to rethink the `labels` prop, and even the component name. Originally, `labels` was supposed to only get the content inside button, whereas now we support disabled button, sublabel, etc, all of which is hard to do while maintaining backwards compatibility (see [#181](https://github.com/iTwin/iTwinUI-react/pull/181)).
