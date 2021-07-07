@@ -17,3 +17,12 @@ This can happen due to the parent container using CSS `overflow` or `position: a
 ## Table
 
 Our table is a styled wrapper around [react-table](https://react-table.tanstack.com/). We recommend going through their documentation and issues before opening new issues in iTwinUI-react.
+
+### Missing table features
+
+If you find that the table is missing a feature that you want, chances are, there is already an open issue for it. You can upvote 👍 the relevant issue (and/or leave a comment) to help us prioritize it.
+
+- [Resizable columns](https://github.com/iTwin/iTwinUI-react/issues/84)
+- [Virtualized rows](https://github.com/iTwin/iTwinUI-react/issues/157)
+- [Pagination](https://github.com/iTwin/iTwinUI-react/issues/159)
+- [Expandable sub-rows](https://github.com/iTwin/iTwinUI-react/issues/192)
