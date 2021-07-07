@@ -20,7 +20,7 @@ Our table is a styled wrapper around [react-table](https://react-table.tanstack.
 
 ### Missing table features
 
-If you find that the table is missing a feature that you want, chances are, there is already an open issue for it. You can upvote 👍 the relevant issue (and/or leave a comment) to help us prioritize it.
+If you find that the table is missing a feature that you want, chances are there is already an existing issue for it. You can upvote 👍 the relevant issue (and/or leave a comment) to help us prioritize it.
 
 - [Resizable columns](https://github.com/iTwin/iTwinUI-react/issues/84)
 - [Virtualized rows](https://github.com/iTwin/iTwinUI-react/issues/157)
