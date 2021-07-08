@@ -8,3 +8,11 @@ Here we need to rethink the `labels` prop, and even the component name. Original
 
 - **`Table`** columns.
 Currently if you want to have a simple table, you need to wrap columns with a parent column. This was done by mistake and `Table` should accept columns list without parent column (see [#153](https://github.com/iTwin/iTwinUI-react/issues/153)).
+
+---
+
+Components/props to rename (discussable):
+
+- **`MenuItem`** props: `badge` → `endIcon` and `icon` → `startIcon`.
+
+- **`Body` → `Text`**. Current name is easily confused with html `body` element.
