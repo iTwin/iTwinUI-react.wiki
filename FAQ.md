@@ -26,3 +26,14 @@ If you find that the table is missing a feature that you want, chances are there
 - [Virtualized rows](https://github.com/iTwin/iTwinUI-react/issues/157)
 - [Pagination](https://github.com/iTwin/iTwinUI-react/issues/159)
 - [Expandable sub-rows](https://github.com/iTwin/iTwinUI-react/issues/192)
+
+### Using react-table v6 locally and iTwinUI-react
+
+iTwinUI-react uses v7 and sometimes people get some build or runtime errors, if they use react-table v6. To solve this, we suggest to use alias for the local package. In `package.json` have something like that:
+```
+...
+"react-table-v6": "npm:react-table@^6.11.5"
+...
+"@types/react-table-v6: "npm:@types/react-table@^6.8.8"
+...
+```
