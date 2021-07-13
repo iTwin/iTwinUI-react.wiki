@@ -12,6 +12,10 @@ This can happen if the child component does not forward its ref ([see docs](http
 
 This can happen due to the parent container using CSS `overflow` or `position: absolute` or `z-index` stacking contexts. (By default, Tooltip is appended to the parent container.) The workaround is to **use `appendTo={() => document.body}`**. 
 
+### I want to show my tooltip on a different element
+
+If you want your popover to be triggered on an element that is not a direct child, you can use the [`reference`](https://github.com/atomiks/tippyjs-react/#reference-reactrefobject--element) prop.
+
 ---
 
 ## Table
