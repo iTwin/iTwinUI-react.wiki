@@ -9,6 +9,10 @@ Here we need to rethink the `labels` prop, and even the component name. Original
 - **`Table`** columns.
 Currently if you want to have a simple table, you need to wrap columns with a parent column. This was done by mistake and `Table` should accept columns list without parent column (see [#153](https://github.com/iTwin/iTwinUI-react/issues/153)).
 
+- **`Modal`** common props.
+Style and className are applied on different parts of modal (overlay and modal itself). Review and decide, how we want those to work. Usually we apply both on the same element of the component.
+
+
 ---
 
 Components/props to rename (discussable):
