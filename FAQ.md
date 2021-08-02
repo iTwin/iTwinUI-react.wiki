@@ -1,5 +1,17 @@
 _Don't see your problem listed here? You can create a [discussion](https://github.com/iTwin/iTwinUI-react/discussions) or [issue](https://github.com/iTwin/iTwinUI-react/issues)._
 
+## iTwinUI-css vs iTwinUI-react
+
+### What is the difference? Do I need one or both?
+
+The base [iTwinUI-css](https://github.com/iTwin/iTwinUI) package is meant to offer standalone component styling, as well as Sass variables for spacing, color, etc.
+
+The iTwinUI-react package depends on and uses styles from the base iTwinUI-css package to offer React components.
+
+If you only need to use the components in isolation, you only need to install iTwinUI-react. But if you're building a complete app, you might also need to make use of the Sass variables exported in iTwinUI-css.
+
+---
+
 ## Popover (tooltips, dropdowns, etc)
 
 Our popover components wrap an external library called [tippy.js](https://atomiks.github.io/tippyjs/). We recommend going through their documentation if you have trouble using them.
