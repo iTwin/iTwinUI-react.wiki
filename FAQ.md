@@ -32,17 +32,20 @@ If you just need a quick way to get started (e.g. for prototyping), you can use 
 
 A much more performative approach is to self-host the font, and use [`<link rel="preload">`](https://web.dev/codelab-preload-web-fonts/). Alternatively, you could also install the font as a dependency using [Fontsource](https://fontsource.org/docs/getting-started) (just make sure you only import the necessary weights/styles/formats).
 
-You can also observe the loading of your fonts using a [FontFaceObserver](https://fontfaceobserver.com/), and only enable the Open Sans font family after they finish loading. iTwinUI offers support for this using the `$iui-font-loaded-class` Sass variable. You should set this variable to the name of a class that can you apply to the `body` element when fonts finish loading. Example:
+You can also observe the loading of your fonts using the [Font Loading API](https://developer.mozilla.org/en-US/docs/Web/API/FontFace) (or with [FontFaceObserver](https://fontfaceobserver.com/)), and only enable the Open Sans font family after they finish loading. iTwinUI offers support for this using the `$iui-font-loaded-class` Sass variable. You should set this variable to the name of a class that can you apply to the `body` element when fonts finish loading. Example:
 ```scss
 // In your scss
-$iui-font-loaded-class: my-webfont-loaded;
+$iui-font-loaded-class: fonts-loaded;
 ```
 ```js
 // In your font loading JS
-new FontFaceObserver('Open Sans').load().then(() => {
-  document.body.classList.add('my-webfont-loaded');
-});
+const font = new FontFace('Open Sans', 'url(/assets/Open-Sans.woff2)');
+await font.load();
+document.fonts.add(font);
+document.body.classList.add('fonts-loaded'); // use the name you set in your scss
 ```
+
+When defining `FontFace` using the above approach, you can add optional descriptors (e.g. weight) and additional source urls (e.g. `local` or `woff`).
 
 Further reading:
 - [Optimize WebFont loading and rendering](https://web.dev/optimize-webfont-loading/) by Ilya Grigorik
