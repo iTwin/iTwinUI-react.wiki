@@ -35,7 +35,11 @@ A much more performative approach is to self-host the font, and use [`<link rel=
 You can also observe the loading of your fonts using the [Font Loading API](https://developer.mozilla.org/en-US/docs/Web/API/FontFace) (or with [FontFaceObserver](https://fontfaceobserver.com/)), and only enable the Open Sans font family after they finish loading. iTwinUI offers support for this using the `$iui-font-loaded-class` Sass variable. You should set this variable to the name of a class that can you apply to the `body` element when fonts finish loading. Example:
 ```scss
 // In your scss
-$iui-font-loaded-class: fonts-loaded;
+@import '@itwin/itwinui-css/scss/style/index';
+$iui-font-loaded-class: fonts-loaded; // name of custom class
+body {
+  @include iui-font-family;
+}
 ```
 ```js
 // In your font loading JS
