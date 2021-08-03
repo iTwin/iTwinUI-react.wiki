@@ -1,4 +1,4 @@
-_Don't see your problem listed here? You can create a [discussion](https://github.com/iTwin/iTwinUI-react/discussions) or [issue](https://github.com/iTwin/iTwinUI-react/issues)._
+_<sub>Don't see your problem listed here? You can create a [discussion](https://github.com/iTwin/iTwinUI-react/discussions) or [issue](https://github.com/iTwin/iTwinUI-react/issues).</sub>_
 
 ## General
 
@@ -14,13 +14,50 @@ The iTwinUI-react package depends on and uses styles from the base iTwinUI-css p
 If you only need to use the components in isolation, you only need to install iTwinUI-react. But if you're building a complete app, you might also need to make use of the Sass variables exported in iTwinUI-css.
 </details>
 
+### Fonts
+
+<details>
+<summary>My project is not using the recommended Open Sans by default.</summary>
+
+Webfont loading is a complex issue, so iTwinUI doesn't automatically load the Open Sans webfont. There are many performance optimizations you might want to make, such as self-hosting, preloading, two-stage rendering, etc.
+
+If you just need a quick way to get started (e.g. for prototyping), you can use [Google Fonts](https://fonts.google.com/specimen/Open+Sans). Add this to your entry-point:
+```html
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+```
+
+A more performative approach is to self-host the font, and use [`<link rel="preload">`](https://web.dev/codelab-preload-web-fonts/). Alternatively, you could also install the font as a dependency using [Fontsource](https://fontsource.org/docs/getting-started) (just make sure you only import the necessary styles).
+
+You can also observe when your fonts have finished loading (e.g. using [FontFaceObserver](https://fontfaceobserver.com/)) and only enable the Open Sans font family after they load.
+
+Further reading:
+- [Optimize WebFont loading and rendering](https://web.dev/optimize-webfont-loading/) by Ilya Grigorik
+- [A comprehensive guide to font loading strategies](https://www.zachleat.com/web/comprehensive-webfonts/) by Zach Leatherman
+
+</details>
+
+<details>
+<summary>Which font styles/weights do I need?</summary>
+
+iTwinUI components only use these font weights: <span style="font-weight: 300;">Light (300)</span>, Normal (400), <span style="font-weight: 600;">Semi-Bold (600)</span>, <span style="font-weight: 700;">Bold (700)</span>, and in some cases, _Normal (400) italic_.
+If you know your application needs a different subset, you can change it on your end (e.g. with [Google Fonts](https://fonts.google.com/share?selection.family=Open%20Sans:ital,wght@0,300;0,400;0,600;0,700;1,400) or [FontSource](https://github.com/fontsource/fontsource/tree/main/packages/open-sans#readme)).
+</details>
+
+<details>
+<summary>Why does my app font look different on different devices?</summary>
+
+If you are not loading the Open Sans webfont on your end, iTwinUI will fallback to the system fonts of the user's platform (e.g. _Segoe UI_ in Windows and _San Francisco_ in macOS).
+</details>
+
 ---
 
 ## Components
 
 ### Popover (tooltips, dropdowns, etc)
 
-Our popover components wrap an external library called [tippy.js](https://atomiks.github.io/tippyjs/). We recommend going through their documentation if you have trouble using them.
+_<sup>Our popover components wrap an external library called [tippy.js](https://atomiks.github.io/tippyjs/). We recommend going through their documentation if you have trouble using them.</sup>_
 
 <details>
 <summary>My tooltip does not show up on hover.</summary>
@@ -42,7 +79,7 @@ If you want your popover to be triggered on an element that is not a direct chil
 
 ### Table
 
-Our table is a styled wrapper around [react-table](https://react-table.tanstack.com/). We recommend going through their documentation and issues before opening new issues in iTwinUI-react.
+_<sup>Our table is a styled wrapper around [react-table](https://react-table.tanstack.com/). We recommend going through their documentation and issues before opening new issues in iTwinUI-react.</sup>_
 
 <details>
 <summary>Missing table features</summary>
