@@ -5,7 +5,8 @@ _<sub>Don't see your problem listed here? You can create a [discussion](https://
 ### iTwinUI packages
 
 <details>
-<summary>What is the difference between iTwinUI-css and iTwinUI-react? Do I need one or both?</summary>
+<summary><strong>What is the difference between iTwinUI-css and iTwinUI-react?</strong> Do I need one or both?</summary>
+<br />
 
 The base [iTwinUI-css](https://github.com/iTwin/iTwinUI) package is meant to offer standalone component styling, as well as Sass variables for spacing, color, etc.
 
@@ -17,7 +18,8 @@ If you only need to use the components in isolation, you only need to install iT
 ### Fonts
 
 <details>
-<summary>My project is not using the recommended Open Sans by default.</summary>
+<summary><strong>My project is not using the recommended Open Sans by default.</strong></summary>
+<br />
 
 Webfont loading is a complex issue, so iTwinUI doesn't automatically load the Open Sans webfont. There are many performance optimizations you might want to make, such as self-hosting, preloading, two-stage rendering, etc.
 
@@ -28,7 +30,7 @@ If you just need a quick way to get started (e.g. for prototyping), you can use 
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
 ```
 
-A more performative approach is to self-host the font, and use [`<link rel="preload">`](https://web.dev/codelab-preload-web-fonts/). Alternatively, you could also install the font as a dependency using [Fontsource](https://fontsource.org/docs/getting-started) (just make sure you only import the necessary styles).
+A much more performative approach is to self-host the font, and use [`<link rel="preload">`](https://web.dev/codelab-preload-web-fonts/). Alternatively, you could also install the font as a dependency using [Fontsource](https://fontsource.org/docs/getting-started) (just make sure you only import the necessary weights/styles/formats).
 
 You can also observe the loading of your fonts using a [FontFaceObserver](https://fontfaceobserver.com/), and only enable the Open Sans font family after they finish loading. iTwinUI offers support for this using the `$iui-font-loaded-class` Sass variable. You should set this variable to the name of a class that can you apply to the `body` element when fonts finish loading. Example:
 ```scss
@@ -49,14 +51,14 @@ Further reading:
 </details>
 
 <details>
-<summary>Which font styles/weights do I need?</summary>
+<summary><strong>Which font styles/weights do I need?</strong></summary>
 
-iTwinUI components only use these font weights: <span style="font-weight: 300;">Light (300)</span>, Normal (400), <span style="font-weight: 600;">Semi-Bold (600)</span>, <span style="font-weight: 700;">Bold (700)</span>, and in some cases, _Normal (400) italic_.
+iTwinUI components only use these font weights: Light (300), Normal (400), Semi-Bold (600), Bold (700), and in some cases, _Normal (400) italic_.
 If you know your application needs a different subset, you can change it on your end (e.g. with [Google Fonts](https://fonts.google.com/share?selection.family=Open%20Sans:ital,wght@0,300;0,400;0,600;0,700;1,400) or [FontSource](https://github.com/fontsource/fontsource/tree/main/packages/open-sans#readme)).
 </details>
 
 <details>
-<summary>Why does my app font look different on different devices?</summary>
+<summary><strong>Why does my app font look different on different devices?</strong></summary>
 
 If you are not loading the Open Sans webfont on your end, iTwinUI will fallback to the system fonts of the user's platform (e.g. _Segoe UI_ in Windows and _San Francisco_ in macOS).
 </details>
@@ -70,19 +72,19 @@ If you are not loading the Open Sans webfont on your end, iTwinUI will fallback 
 _<sup>Our popover components wrap an external library called [tippy.js](https://atomiks.github.io/tippyjs/). We recommend going through their documentation if you have trouble using them.</sup>_
 
 <details>
-<summary>My tooltip does not show up on hover.</summary>
+<summary><strong>My tooltip does not show up on hover.</strong></summary>
 
 This can happen if the child component does not forward its ref ([see docs](https://github.com/atomiks/tippyjs-react#component-children)). It can also happen if the child component is disabled. One workaround is to **wrap your content** in a `div` or `span`.
 </details>
 
 <details>
-<summary>My tooltip appears cut off!</summary>
+<summary><strong>My tooltip appears cut off!</strong></summary>
 
 This can happen due to the parent container using CSS `overflow` or `position: absolute` or `z-index` stacking contexts. (By default, Tooltip is appended to the parent container.) The workaround is to **use `appendTo={() => document.body}`**. 
 </details>
 
 <details>
-<summary>I want to show my tooltip on a different element</summary>
+<summary><strong>I want to show my tooltip on a different element</strong></summary>
 
 If you want your popover to be triggered on an element that is not a direct child, you can use the [`reference`](https://github.com/atomiks/tippyjs-react/#reference-reactrefobject--element) prop.
 </details>
@@ -92,7 +94,7 @@ If you want your popover to be triggered on an element that is not a direct chil
 _<sup>Our table is a styled wrapper around [react-table](https://react-table.tanstack.com/). We recommend going through their documentation and issues before opening new issues in iTwinUI-react.</sup>_
 
 <details>
-<summary>Missing table features</summary>
+<summary><strong>Missing table features</strong></summary>
 
 If you find that our table is missing a feature, there may already be an existing issue for it. You can upvote 👍 the relevant issue (and/or leave a comment) to help us prioritize it.
 
@@ -103,7 +105,7 @@ If you find that our table is missing a feature, there may already be an existin
 </details>
 
 <details>
-<summary>Conflicts with react-table v6</summary>
+<summary><strong>Conflicts with react-table v6</strong></summary>
 
 iTwinUI-react uses react-table v7, which can cause problems if your project is also using react-table v6. It can help to use custom aliases in package.json for both react-table v6 and its types:
 
