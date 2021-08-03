@@ -30,7 +30,17 @@ If you just need a quick way to get started (e.g. for prototyping), you can use 
 
 A more performative approach is to self-host the font, and use [`<link rel="preload">`](https://web.dev/codelab-preload-web-fonts/). Alternatively, you could also install the font as a dependency using [Fontsource](https://fontsource.org/docs/getting-started) (just make sure you only import the necessary styles).
 
-You can also observe when your fonts have finished loading (e.g. using [FontFaceObserver](https://fontfaceobserver.com/)) and only enable the Open Sans font family after they load.
+You can also observe the loading of your fonts using a [FontFaceObserver](https://fontfaceobserver.com/), and only enable the Open Sans font family after they finish loading. iTwinUI offers support for this using the `$iui-font-loaded-class` Sass variable. You should set this variable to the name of a class that can you apply to the `body` element when fonts finish loading. Example:
+```scss
+// In your scss
+$iui-font-loaded-class: my-webfont-loaded;
+```
+```js
+// In your font loading JS
+new FontFaceObserver('Open Sans').load().then(() => {
+  document.body.classList.add('my-webfont-loaded');
+});
+```
 
 Further reading:
 - [Optimize WebFont loading and rendering](https://web.dev/optimize-webfont-loading/) by Ilya Grigorik
