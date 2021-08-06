@@ -30,9 +30,35 @@ If you just need a quick way to get started (e.g. for prototyping), you can use 
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
 ```
 
-A much more performative approach is to self-host the font, and use [`<link rel="preload">`](https://web.dev/codelab-preload-web-fonts/). Alternatively, you could also install the font as a dependency using [Fontsource](https://fontsource.org/docs/getting-started) (just make sure you only import the necessary weights/styles/formats).
+If you know the url where the font is hosted, you can load it using [`<link rel="preload">`](https://web.dev/codelab-preload-web-fonts/). Combining this with the [`font-display`](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display) property in your `font-face` will usually give you great performance.
 
-You can also observe the loading of your fonts using the [Font Loading API](https://developer.mozilla.org/en-US/docs/Web/API/FontFace) (or with [FontFaceObserver](https://fontfaceobserver.com/)), and only enable the Open Sans font family after they finish loading. iTwinUI offers support for this using the `$iui-font-loaded-class` Sass variable. You should set this variable to the name of a class that can you apply to the `body` element when fonts finish loading. Example:
+Alternatively, you can also install the font as a dependency using [Fontsource](https://fontsource.org/docs/getting-started) and import the necessary weights/styles in your entry point. Fontsource will declare the font-face for you, with `font-display: swap` and optimized unicode ranges.
+```js
+import '@fontsource/open-sans/300.css';
+import '@fontsource/open-sans/400.css';
+import '@fontsource/open-sans/600.css';
+import '@fontsource/open-sans/700.css';
+```
+
+Further reading:
+- [Optimize WebFont loading and rendering](https://web.dev/optimize-webfont-loading/) by Ilya Grigorik
+- [FontSource](https://github.com/fontsource/fontsource) on Github
+
+</details>
+
+<details>
+<summary><strong>Which font styles/weights do I need?</strong></summary>
+
+iTwinUI components only use these font weights: Light (300), Normal (400), Semi-Bold (600), Bold (700), and in some cases, _Normal (400) italic_.
+If you know the subset your application needs, you can customize it on your end (e.g. with [Google Fonts](https://fonts.google.com/share?selection.family=Open%20Sans:ital,wght@0,300;0,400;0,600;0,700;1,400) or [FontSource](https://github.com/fontsource/fontsource/tree/main/packages/open-sans#readme)).
+</details>
+
+<details>
+<summary><strong>What if I want to customize the loading/rendering of my webfont?</strong></summary>
+
+You can observe the loading of your fonts using the [Font Loading API](https://developer.mozilla.org/en-US/docs/Web/API/FontFace) (or with [FontFaceObserver](https://fontfaceobserver.com/)), and only enable the Open Sans font family when you want.
+
+iTwinUI offers partial support for this using the `iui-font-family` Sass mixin and `$iui-font-loaded-class` Sass variable. You should include this mixin in your `body` and set the value of this variable to the name of a class that can you apply to `body` when fonts finish loading. Example:
 ```scss
 // In your scss
 @import '@itwin/itwinui-css/scss/style/index';
@@ -49,19 +75,11 @@ document.fonts.add(font);
 document.body.classList.add('fonts-loaded'); // use the name you set in your scss
 ```
 
-When defining `FontFace` using the above approach, you can add optional descriptors (e.g. weight) and additional source urls (e.g. `local` or `woff`).
+When defining `FontFace` using this approach, you can add optional descriptors (e.g. weight) and additional source urls (e.g. `local` or `woff`) similar to `font-face` in CSS.
 
 Further reading:
-- [Optimize WebFont loading and rendering](https://web.dev/optimize-webfont-loading/) by Ilya Grigorik
 - [A comprehensive guide to font loading strategies](https://www.zachleat.com/web/comprehensive-webfonts/) by Zach Leatherman
-
-</details>
-
-<details>
-<summary><strong>Which font styles/weights do I need?</strong></summary>
-
-iTwinUI components only use these font weights: Light (300), Normal (400), Semi-Bold (600), Bold (700), and in some cases, _Normal (400) italic_.
-If you know your application needs a different subset, you can change it on your end (e.g. with [Google Fonts](https://fonts.google.com/share?selection.family=Open%20Sans:ital,wght@0,300;0,400;0,600;0,700;1,400) or [FontSource](https://github.com/fontsource/fontsource/tree/main/packages/open-sans#readme)).
+- [The acceptable FOIT](https://www.malthemilthers.com/font-loading-strategy-acceptable-flash-of-invisible-text/) by Malthe Milthers
 </details>
 
 <details>
