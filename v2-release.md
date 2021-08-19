@@ -12,7 +12,7 @@ Currently if you want to have a simple table, you need to wrap columns with a pa
 - **`Modal`** common props.
 Style and className are applied on different parts of modal (overlay and modal itself). Review and decide how we want those to work. Usually we apply both on the same element of the component.
 
-- **`Wizard` workflow variant should be a separate component.**
+- **`Wizard` workflow diagram** should be a separate component.
 
 ---
 
