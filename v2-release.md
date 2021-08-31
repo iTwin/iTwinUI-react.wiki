@@ -14,7 +14,7 @@ Style and className are applied on different parts of modal (overlay and modal i
 
 - **`Wizard` workflow diagram** should be a separate component.
 
-- **`HeaderButton` properties `name` and `description`** should be renamed as `name` property is existing in native `button` which we reuse types from. Can be `label` or `sublabel`. Up for discussion.
+- **`HeaderButton`** properties `name` and `description` should be renamed as `name` property is existing in native `button` which we reuse types from. Can be `label` or `sublabel`. Up for discussion.
 
 ---
 
