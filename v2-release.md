@@ -16,6 +16,8 @@ Style and className are applied on different parts of modal (overlay and modal i
 
 - **`HeaderButton`** properties `name` and `description` should be renamed as `name` property is existing in native `button` which we reuse types from. Can be `label` or `sublabel`. Up for discussion.
 
+- **`SelectOption`** takes all the passed props and applies on the DOM element. This gives issues, as before people were passing custom objects (because SelectOption was defined with generic). As this is something we cannot really check, we might want to either update generic type or actually move all the rest props to a separate property and ask for those there. Need to review other components with similar approach.
+
 ---
 
 Components/props to rename (discussable):
