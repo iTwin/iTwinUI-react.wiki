@@ -18,6 +18,8 @@ Style and className are applied on different parts of modal (overlay and modal i
 
 - **`SelectOption`** takes all the passed props and applies on the DOM element. This gives issues, as before people were passing custom objects (because SelectOption was defined with generic). As this is something we cannot really check, we might want to either update generic type or actually move all the rest props to a separate property and ask for those there. Need to review other components with similar approach.
 
+- **`DropdownMenu`** requires `children` to be a function that accepts `close` parameter. It is really annoying, maybe we need a flag prop to either close on click or accept both function and simple elements.
+
 ---
 
 Components/props to rename (discussable):
