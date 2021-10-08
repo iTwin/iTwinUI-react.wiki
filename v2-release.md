@@ -32,3 +32,5 @@ Also, it can be used not only for user icons, but also to display images of prod
 - **`Body` → `Paragraph`**. Current name is easily confused with html `body` element.
 
 - **`MenuItem`, `HorizontalTab` and other similar sub-components.** Many UI libs are placing sub-components under the main one e.g. `<Menu.Item .../>`.
+
+- We have `translated***` and `localization` props in different components, need to choose one of these.
