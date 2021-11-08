@@ -4,7 +4,10 @@ List of _planned_ breaking changes/features for the v2 release of iTwinUI-react:
 Currently our components use a mix of extending native html attributes and providing individual props for them. Instead, we might want to expose a single prop for handling native attributes (similar to mui [`inputProps`](https://material-ui.com/api/text-field/#advanced-configuration)). This will also help in cases where we need to expose props for multiple elements in the same component.
 
 - **`HorizontalTabs` and `VerticalTabs`**.
-Here we need to rethink the `labels` prop, and the component name. Originally, `labels` was supposed to only get the content inside button, whereas now we support disabled button, sublabel, icon, etc. Also both orientations should be removed and combined into a single `Tabs` component.
+Here we need to rethink and improve the whole API.
+  - split into separate components: `TabsWrapper`, `TabPanel`
+  - rename `labels` or even accept as `children`
+  - both orientations should be removed and combined into a single `Tabs` component.
 
 - **`Table`** columns.
 Currently if you want to have a simple table, you need to wrap columns with a parent column. This was done by mistake and `Table` should accept columns list without parent column (see [#153](https://github.com/iTwin/iTwinUI-react/issues/153)).
@@ -33,4 +36,4 @@ Also, it can be used not only for user icons, but also to display images of prod
 
 - **`MenuItem`, `HorizontalTab` and other similar sub-components.** Many UI libs are placing sub-components under the main one e.g. `<Menu.Item .../>`.
 
-- We have `translated***` and `localization` props in different components, need to choose one of these.
+- We have `translated-**` and `localization` props in different components, need to choose one of these.
