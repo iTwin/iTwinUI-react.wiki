@@ -92,6 +92,24 @@ If you are not loading the Open Sans webfont on your end, iTwinUI will fallback 
 
 ## Components
 
+### ThemeProvider / useTheme
+
+<details>
+
+<summary><strong>How do I get access to the current theme?</strong></summary>
+
+You should already have this information somewhere, because you are supposed to maintain your own state for the theme.
+
+Despite its name, `ThemeProvider` does not currently use the context API. And `useTheme` does not return the currently used theme. Both of them just set the right classes to make theme switching work.
+
+Your usage should look something like this:
+```tsx
+const [theme, setTheme] = React.useState('dark'); // or store this in global state
+useTheme(theme); // or <ThemeProvider theme={theme} />
+```
+
+</details>
+
 ### Popover (tooltips, dropdowns, etc)
 
 _<sup>Our popover components wrap an external library called [tippy.js](https://atomiks.github.io/tippyjs/). We recommend going through their documentation if you have trouble using them.</sup>_
