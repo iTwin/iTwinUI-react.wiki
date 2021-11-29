@@ -143,8 +143,6 @@ If you find that our table is missing a feature, there may already be an existin
 
 - [Resizable columns](https://github.com/iTwin/iTwinUI-react/issues/84)
 - [Virtualized rows](https://github.com/iTwin/iTwinUI-react/issues/157)
-- [Pagination](https://github.com/iTwin/iTwinUI-react/issues/159)
-- [Expandable sub-rows](https://github.com/iTwin/iTwinUI-react/issues/192)
 </details>
 
 <details>
