@@ -121,13 +121,13 @@ This can happen if the child component does not forward its ref ([see docs](http
 </details>
 
 <details>
-<summary><strong>My tooltip appears cut off!</strong></summary>
+<summary><strong>My tooltip/dropdown appears cut off or beneath other elements.</strong></summary>
 
 This can happen due to the parent container using CSS `overflow` or `position: absolute` or `z-index` stacking contexts. (By default, Tooltip is appended to the parent container.) The workaround is to **use `appendTo={() => document.body}`**. 
 </details>
 
 <details>
-<summary><strong>I want to show my tooltip on a different element</strong></summary>
+<summary><strong>I want to show my tooltip on a different element.</strong></summary>
 
 If you want your popover to be triggered on an element that is not a direct child, you can use the [`reference`](https://github.com/atomiks/tippyjs-react/#reference-reactrefobject--element) prop.
 </details>
