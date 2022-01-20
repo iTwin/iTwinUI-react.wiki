@@ -23,6 +23,8 @@ Style and className are applied on different parts of modal (overlay and modal i
 
 - **`DropdownMenu`** requires `children` to be a function that accepts `close` parameter. It is really annoying, maybe we need a flag prop to either close on click or we could also accept both function and simple elements.
 
+- **`Input`** has custom size prop and native input has size prop, which we drop out. Need to rename our prop and return the native prop.
+
 ---
 
 Components/props to rename (discussable):
