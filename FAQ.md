@@ -8,11 +8,13 @@ _<sub>Don't see your problem listed here? You can create a [discussion](https://
 <summary><strong>What is the difference between iTwinUI-css and iTwinUI-react?</strong> Do I need one or both?</summary>
 <br />
 
-The base [iTwinUI-css](https://github.com/iTwin/iTwinUI) package is meant to offer standalone component styling, as well as Sass variables for spacing, color, etc.
+The base [iTwinUI-css](https://github.com/iTwin/iTwinUI) package is meant to offer framework-agnostic component styling, as well as Sass variables for spacing, color, etc.
 
 The iTwinUI-react package depends on and uses styles from the base iTwinUI-css package to offer React components.
 
-If you only need to use the components in isolation, you only need to install iTwinUI-react. But if you're building a complete app, you might also need to make use of the Sass variables exported in iTwinUI-css.
+In most cases, you will be able to just install iTwinUI-react to use the components, and still be able to use the variables from iTwinUI-css (through transitive dependency).
+
+If your application has multiple dependencies which require different versions of iTwinUI-react, then you need to make sure that they are all synced to the same version. This might involve force resolving versions if they are incompatible. See [the section on version conflicts](https://github.com/iTwin/iTwinUI-react/wiki/version-conflicts) for more details.
 </details>
 
 ### Fonts
