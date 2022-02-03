@@ -139,15 +139,6 @@ If you want your popover to be triggered on an element that is not a direct chil
 _<sup>Our table is a styled wrapper around [react-table](https://react-table.tanstack.com/). We recommend going through their documentation and issues before opening new issues in iTwinUI-react.</sup>_
 
 <details>
-<summary><strong>Missing table features</strong></summary>
-
-If you find that our table is missing a feature, there may already be an existing issue for it. You can upvote 👍 the relevant issue (and/or leave a comment) to help us prioritize it.
-
-- [Resizable columns](https://github.com/iTwin/iTwinUI-react/issues/84)
-- [Virtualized rows](https://github.com/iTwin/iTwinUI-react/issues/157)
-</details>
-
-<details>
 <summary><strong>Conflicts with react-table v6</strong></summary>
 
 iTwinUI-react uses react-table v7, which can cause problems if your project is also using react-table v6. It can help to use custom aliases in package.json for both react-table v6 and its types:
