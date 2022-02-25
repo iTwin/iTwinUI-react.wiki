@@ -125,7 +125,9 @@ This can happen if the child component does not forward its ref ([see docs](http
 <details>
 <summary><strong>My tooltip/dropdown appears cut off or beneath other elements.</strong></summary>
 
-This can happen due to the parent container using CSS `overflow` or `position: absolute` or `z-index` stacking contexts. (By default, Tooltip is appended to the parent container.) The workaround is to **use `appendTo={() => document.body}`**. 
+From 1.32.0 onwards, our popover gets appended to the document `body`, so this issue usually happens when it's nested inside another popover. The workaround is to **use `appendTo='parent'`** on the nested popover.
+
+Prior to 1.32.0, our popover is appended to the parent container. This can cause issues if the parent container using CSS `overflow` or `position: absolute` or `z-index` stacking contexts. The workaround is to **use `appendTo={() => document.body}`**. 
 </details>
 
 <details>
