@@ -25,8 +25,6 @@ Style and className are applied on different parts of modal (overlay and modal i
 
 - **`Input`** has custom size prop and native input has size prop, which we drop out. Need to rename our prop and return the native prop.
 
-- **`Popover`** in all the components should get `appendTo={ownerDocument.body}` by default. https://github.com/iTwin/iTwinUI-react/discussions/514
-
 ---
 
 Components/props to rename (discussable):
