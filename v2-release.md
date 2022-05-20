@@ -41,3 +41,5 @@ Also, it can be used not only for user icons, but also to display images of prod
 - **`MenuItem`, `HorizontalTab` and other similar sub-components.** Many UI libs are placing sub-components under the main one e.g. `<Menu.Item .../>`.
 
 - We have `translated-**` and `localization` props in different components, need to choose one of these.
+
+- **`RadioTile`** props: `description` → `sublabel`.
