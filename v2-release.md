@@ -25,7 +25,7 @@ Style and className are applied on different parts of modal (overlay and modal i
 
 - **`Input`** has custom size prop and native input has size prop, which we drop out. Need to rename our prop and return the native prop.
 
-- **`Tile`** - instead of props for everything, we should have composition like `Carousel` is done.
+- **`Tile`** - instead of props for everything, we should have composition like `Carousel` is done. Also,
 
 ---
 
