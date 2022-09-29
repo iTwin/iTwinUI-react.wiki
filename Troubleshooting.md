@@ -1,0 +1,5 @@
+- `yarn build` gives problems: Try using node version 16+ instead of 17+
+  - This might be due to a problem [Storybook](https://storybook.js.org/) that it might fix soon.
+  - The workaround is to confirm you are using node version 16+ and not 17+
+  - You can use [nvm](https://github.com/nvm-sh/nvm#installing-and-updating) to download and use multiple versions of node at the same time
+    - [Installation guide](https://github.com/nvm-sh/nvm#installing-and-updating) and [Usage guide](https://github.com/nvm-sh/nvm#intro)
