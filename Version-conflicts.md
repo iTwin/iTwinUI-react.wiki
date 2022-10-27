@@ -48,3 +48,5 @@ As more and more libraries are built on top of iTwinUI, it is natural that your 
 The most important thing to remember here is that you need to make sure your lockfile only has ONE version of `@itwin/itwinui-css` and ONE of `@itwin/itwinui-react`. If the packages built on top of iTwinUI follow the recommendations above, then this should be pretty straightforward as your application is in control of the exact version that's intalled.
 
 If the packages do not make it easy to synchronize to a single version, then you can force it to the version you want using [yarn resolutions](https://classic.yarnpkg.com/en/docs/selective-version-resolutions/) for yarn v1, [npm overrides](https://docs.npmjs.com/cli/v8/configuring-npm/package-json#overrides) for npm v8 and later, or [npm-force-resolutions](https://www.npmjs.com/package/npm-force-resolutions) for npm v7 and below.
+
+*Note:* You might need to remove `node-modules` and reinstall it for resolutions to work.
