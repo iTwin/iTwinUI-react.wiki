@@ -1,12 +1,18 @@
-This wiki page is to document all of the changes occurring to iTwinUI-react with the upcoming version 2. It is arranged following our storybook page (https://itwin.github.io/iTwinUI-react/?path=/story/overview--page).
+This wiki page is to document all of the changes occurring to iTwinUI-react with the upcoming version 2. This includes things like component name changes, component structure changes, visual changes, file renames and moves, and deprecation. You can see the changes made to iTwinUI (CSS) recently for CSS v1 at https://github.com/iTwin/iTwinUI/wiki/v1-Migration-guide.
+
+This file is arranged following our storybook page (https://itwin.github.io/iTwinUI-react/?path=/story/overview--page).
+👁‍🗨 signifies a visual change
+🆕 signifies a change that needs to be updated by users (includes component name, structure, and property changes)
 
 # General
+- 👁‍🗨 Font has changed to prefer 'Noto Sans'.
 
 # Components
 
 ## Core
 
 ### Alert
+- 
 
 ### Badge
 
