@@ -6,6 +6,9 @@ This wiki page is to document all of the changes occurring to iTwinUI-react with
 # General
 - 👁‍🗨 Font has changed to prefer 'Noto Sans'.
 
+## Variables
+
+
 # Components 
 The components part of this file is arranged following our storybook page (https://itwin.github.io/iTwinUI-react/?path=/story/overview--page).
 
