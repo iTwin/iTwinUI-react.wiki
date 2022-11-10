@@ -7,6 +7,11 @@ This wiki page is to document all of the changes occurring to iTwinUI-react with
 
 # General
 - 👁‍🗨 Font has changed to prefer 'Noto Sans'.
+- 👁‍🗨 Line height has changed from 11px to 12px.
+
+## Dependencies
+- iTwinUI-react v2 depends on iTwinUI CSS version 1 (“@itwin/itwinui-css”: “1.0.0”) and on the new iTwinUI variables package version 1 (“@itwinui/itwinui-variables”: “0.3.0”)
+
 
 ## Variables
 
@@ -18,7 +23,11 @@ The components part of this file is arranged following our storybook page (https
 ## Core
 
 ### Alert
-- 
+- Sticky alert now has spacing between the top and sides of the page.
+- The previously deprecated property `onClick` has been removed and can no longer be used. Instead, use `clickableTextProps`.
+
+## Avatar
+- See `UserIcon`.
 
 ### Badge
 
@@ -45,6 +54,7 @@ The components part of this file is arranged following our storybook page (https
 ### Footer
 
 ### Header
+- The property `userIcon` has been deprecated. Avatars (previously user icons) can now be part of the `actions` property list.
 
 ### InformationalPanel
 
@@ -53,6 +63,9 @@ The components part of this file is arranged following our storybook page (https
 ### SideNavigation
 
 ### SkipToContentLink
+
+### Stepper
+- See `Wizard`.
 
 ### Surface
 
@@ -75,10 +88,20 @@ The components part of this file is arranged following our storybook page (https
 ### Tree
 
 ### UserIcon
+- `UserIcon` has been deprecated in favor of `Avatar`.
+- `UserIconProps` has been deprecated in favor of `AvatarProps`.
 
 ### UserIconGroup
+- `UserIconGroup` has been deprecated in favor of `AvatarGroup`.
+- `UserIconGroupProps` has been deprecated in favor of `AvatarGroupProps`.
 
 ### Wizard
+- `Wizard` has been deprecated in favor of `Stepper` and `WorkflowDiagram`. `Stepper is used for the ‘basic’ and ‘long’ types of wizard. `WorkflowDiagram` is used for the ‘workflow’ type of wizard. Continue using property `type` for `Stepper`. `WorkflowDiagram` has no property `type` as there is only one type – workflow.
+- `WizardProps` has been deprecated in favor of `StepperProps` and `WorkflowDiagramProps`.
+- `WizardLocalization` has been deprecated in favor of `StepperLocalization` and `Workflow ??????
+
+### WorkflowDiagram
+- See `Wizard`.
 
 ## Typography
 
