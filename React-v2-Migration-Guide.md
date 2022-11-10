@@ -1,4 +1,4 @@
-----------------------------------------------------------IS BEING EDITED DO NOT CHANGE------------------------------------------------------------------
+CAN BE EDITED
 
 This wiki page is to document all of the changes occurring to iTwinUI-react with the upcoming version 2. This includes things like component name changes, component structure changes, visual changes, file renames and moves, and deprecation. You can see the changes made to iTwinUI (CSS) recently for CSS v1 at https://github.com/iTwin/iTwinUI/wiki/v1-Migration-guide.
 
@@ -96,7 +96,7 @@ The components part of this file is arranged following our storybook page (https
 - `UserIconGroupProps` has been deprecated in favor of `AvatarGroupProps`.
 
 ### Wizard
-- `Wizard` has been deprecated in favor of `Stepper` and `WorkflowDiagram`. `Stepper is used for the ‘basic’ and ‘long’ types of wizard. `WorkflowDiagram` is used for the ‘workflow’ type of wizard. Continue using property `type` for `Stepper`. `WorkflowDiagram` has no property `type` as there is only one type – workflow.
+- `Wizard` has been deprecated in favor of `Stepper` and `WorkflowDiagram`. `Stepper` is used for the ‘basic’ and ‘long’ types of wizard. `WorkflowDiagram` is used for the ‘workflow’ type of wizard. Continue using property `type` for `Stepper`. `WorkflowDiagram` has no property `type` as there is only one type – workflow.
 - `WizardProps` has been deprecated in favor of `StepperProps` and `WorkflowDiagramProps`.
 - `WizardLocalization` has been deprecated in favor of `StepperLocalization` and `Workflow ??????
 
