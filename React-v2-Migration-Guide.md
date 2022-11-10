@@ -31,6 +31,7 @@ The components part of this file is arranged following our storybook page (https
 - See `UserIcon`.
 
 ### Badge
+- IE support has ended and can affect this component.
 
 ### Breadcrumbs
 
@@ -92,6 +93,7 @@ The components part of this file is arranged following our storybook page (https
 - `UserIcon` has been deprecated in favor of `Avatar`.
 - `UserIconProps` has been deprecated in favor of `AvatarProps`.
 - `UserIconStatus` has been deprecated in favor of `AvatarStatus`.
+- Class names have been altered: 'iui-user-icon' is now 'iui-avatar', 'iui-user-icon-list' is now 'iui-avatar-list', and 'iui-user-icon-count' is now 'iui-avatar-count'.
 
 ### UserIconGroup
 - `UserIconGroup` has been deprecated in favor of `AvatarGroup`.
@@ -134,10 +136,13 @@ The components part of this file is arranged following our storybook page (https
 ## Buttons
 
 ### Button
+- Class names for style type (eg. 'iui-cta', 'iui-high-visibility') have been converted into data attributes under the attribute name `data-iui-variant`. Instead of `classname = "iui-cta"` it is now `data-iui-variant = "cta"`. _**This also applies to all button subtypes (eg. DropdownButton, IconButton, etc.).**_
+- The class name "iui-button-label" has been removed from the `span` that surrounds a buttons's children.
 
 ### ButtonGroup
 
 ### DropdownButton
+- The class name "iui-dropdown" is now "iui-button-dropdown".
 
 ### IconButton
 
