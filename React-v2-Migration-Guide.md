@@ -8,6 +8,7 @@ This wiki page is to document all of the changes occurring to iTwinUI-react with
 # General
 - 👁‍🗨 Font has changed to prefer 'Noto Sans'.
 - 👁‍🗨 Line height has changed from 11px to 12px.
+- We have officially ended support of Internet Explorer. If you still need IE support, please contact the team or make an issue.
 
 ## Dependencies
 - iTwinUI-react v2 depends on iTwinUI CSS version 1 (“@itwin/itwinui-css”: “1.0.0”) and on the new iTwinUI variables package version 1 (“@itwinui/itwinui-variables”: “0.3.0”)
@@ -90,6 +91,7 @@ The components part of this file is arranged following our storybook page (https
 ### UserIcon
 - `UserIcon` has been deprecated in favor of `Avatar`.
 - `UserIconProps` has been deprecated in favor of `AvatarProps`.
+- `UserIconStatus` has been deprecated in favor of `AvatarStatus`.
 
 ### UserIconGroup
 - `UserIconGroup` has been deprecated in favor of `AvatarGroup`.
