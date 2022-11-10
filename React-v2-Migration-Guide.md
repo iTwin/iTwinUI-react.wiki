@@ -1,3 +1,5 @@
+IS BEING EDITED DO NOT CHANGE
+
 This wiki page is to document all of the changes occurring to iTwinUI-react with the upcoming version 2. This includes things like component name changes, component structure changes, visual changes, file renames and moves, and deprecation. You can see the changes made to iTwinUI (CSS) recently for CSS v1 at https://github.com/iTwin/iTwinUI/wiki/v1-Migration-guide.
 
 - 👁‍🗨 signifies a visual change
