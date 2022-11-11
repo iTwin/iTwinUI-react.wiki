@@ -28,9 +28,90 @@ We've replaced sass variables with CSS variables
 - `$iui-color-system-*` have been removed
 - `$iui-baseline` is removed, the closest variable would be `--iui-size-s` (12px)
 
-- `$iui-elevation-0` is now `--iui-shadow-0`
-- 
-- `--iui-shadow-0`
+$iui-elevation-color > --iui-shadow-color
+- `$iui-elevation-0` > `--iui-shadow-0`
+- `$iui-elevation-2` > `--iui-shadow-1`
+- `$iui-elevation-4` > `--iui-shadow-2`
+- `$iui-elevation-8` > `--iui-shadow-3`
+- `$iui-elevation-16` > `--iui-shadow-4`
+- `$iui-elevation-24` > `--iui-shadow-5`
+
+$iui-speed-xxx > --iui-duration-xxx
+- $iui-speed-instant > --iui-duration-0
+- $iui-speed-fast > --iui-duration-1
+- $iui-speed > --iui-duration-2
+- $iui-speed-slow > --iui-duration-3
+
+$iui- > --iui-
+- $iui-xxs > --iui-size-3xs
+- $iui-xs > --iui-size-2xs
+- $iui-s > --iui-size-xs
+- $iui-sm > --iui-size-s
+- $iui-m > --iui-size-m
+- $iui-l > --iui-size-l
+- $iui-xl > --iui-size-xl
+- $iui-xxl > --iui-size-2xl
+- $iui-3xl > --iui-size-3xl
+
+--Border Radius--
+- $iui-border-radius > --iui-border-radius-1
+- $iui-border-radius-round > --iui-border-radius-round (?????)
+
+$iui-component-offset has been removed, replace with ???
+
+$iui-component-height switched to css variable, no text change (??? mention?)
+
+$iui-component-padding-vertical-small and $iui-component-padding-vertical-large have been removed, replace with ???
+
+$iui-blur-filter has been removed, replace with ???
+
+--Typography--
+
+$iui-sans-fallback has been removed, replace with  ???
+$iui-sans > --iui-font-sans
+$iui-monospace > --iui-font-mono
+$iui-font-family has been removed, replace with  ???
+
+$iui-font-weight-light - unchanged, css variable now
+$iui-font-weight-normal - unchanged, css variable now
+$iui-font-weight-semibold - unchanged, css variable now
+$iui-font-weight-bold - unchanged, css variable now
+
+$iui-font-size > --iui-font-size-0
+$iui-font-size-small > --iui-font-size-1
+$iui-font-size-leading > --iui-font-size-2
+$iui-font-size-subheading > --iui-font-size-3
+$iui-font-size-title > --iui-font-size-4
+$iui-font-size-headline > --iui-font-size-5
+
+$iui-font-loaded-class removed
+
+--Theme--
+
+$iui-color-background-1 > --iui-color-background
+$iui-color-background-2 > --iui-color-background-backdrop
+$iui-color-background-3 > if you're using these as backgrounds, you should consider changing to use --iui-color-background
+$iui-color-background-4 > if you're using this as a background, you should consider changing to use --iui-color-background
+$iui-color-background-5 > if you're using these as backgrounds, you should consider changing to use --iui-color-background
+
+zebra striping - --iui-color-background-zebra
+iui-color-background should use --iui-color-background-hover for hover state
+- $iui-color-background-1-overlay > --iui-color-background-hover
+iui-color-background-backdrop should use --iui-color-background-backdrop-hover for hover state
+iui-color-background-disabled should use --iui-color-background-disabled-hover for hover state
+
+$iui-color-background-primary > could be either --iui-color-background-informational or --iui-color-background-accent (currently bentleys default for accent is the same as informational, but to introduce branding colors you should replace -accent)
+$iui-color-background-primary-overlay > --iui-color-background-accent-hover or --iui-color-background-informational-hover (see above description)
+$iui-color-background-positive-overlay > --iui-color-background-positive-hover
+$iui-color-background-warning-overlay > --iui-color-background-warning-hover
+$iui-color-background-negative-overlay > --iui-color-background-negative-hover
+
+Opacity
+$iui-opacity-1 through -6 are the same but in css variables
+
+
+
+
 
 # Components 
 The components part of this file is arranged following our storybook page (https://itwin.github.io/iTwinUI-react/?path=/story/overview--page).
