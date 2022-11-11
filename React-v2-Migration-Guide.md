@@ -97,8 +97,8 @@ $iui-color-background-5 > if you're using these as backgrounds, you should consi
 zebra striping - --iui-color-background-zebra
 iui-color-background should use --iui-color-background-hover for hover state
 - $iui-color-background-1-overlay > --iui-color-background-hover
-iui-color-background-backdrop should use --iui-color-background-backdrop-hover for hover state
-iui-color-background-disabled should use --iui-color-background-disabled-hover for hover state
+$iui-color-background-backdrop should use --iui-color-background-backdrop-hover for hover state
+$iui-color-background-disabled should use --iui-color-background-disabled
 
 $iui-color-background-primary > could be either --iui-color-background-informational or --iui-color-background-accent (currently bentleys default for accent is the same as informational, but to introduce branding colors you should replace -accent)
 $iui-color-background-primary-overlay > --iui-color-background-accent-hover or --iui-color-background-informational-hover (see above description)
@@ -148,9 +148,31 @@ $iui-icons-color-positive > --iui-color-icon-positive
 $iui-icons-color-warning > --iui-color-icon-warning
 $iui-icons-color-negative > --iui-color-icon-negative
 
+$iui-color-foreground-accessory > --iui-color-white
 
+$iui-color-foreground-primary > --iui-color-icon or --iui-color-border or --iui-color-text-accent or --iui-color-text-informational (use relevant variable)
+$iui-color-foreground-positive > --iui-color-icon or --iui-color-border or --iui-color-text-positive (use relevant variable)
+$iui-color-foreground-warning> --iui-color-icon or --iui-color-border or --iui-color-text-warning(use relevant variable)
+$iui-color-foreground-negative > --iui-color-icon or --iui-color-border or --iui-color-text-negative  (use relevant variable)
 
+--iui-color-foreground-body-rgb > --iui-color-foreground-hsl
+xxx > --iui-color-background-hsl *new variable
+--iui-color-foreground-primary-rgb > --iui-color-accent-hsl or --iui-color-informational-hsl
+--iui-color-foreground-positive-rgb > --iui-color-positive-hsl
+--iui-color-foreground-warning-rgb > --iui-color-warning-hsl
+--iui-color-foreground-negative-rgb > --iui-color-negative-hsl
 
+rgba( var(--iui-color-foreground-body-rgb), var(--iui-opacity-6) ) > hsl( var(--iui-color-foreground-hsl) / var(--iui-opacity-6) )
+
+If using $iui-color-background-4/5 as border:
+$iui-color-background-4 > --iui-color-border-subtle
+$iui-color-background-5 > --iui-color-border
+
+--iui-color-border-disabled *new variable
+
+Inputs:
+$iui-color-foreground-body-x > --iui-color-border-foreground and --iui-color-border-foreground-hover
+$iui-color-foreground-body-invert doesn't exist anymore
 
 
 
