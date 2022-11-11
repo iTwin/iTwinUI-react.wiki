@@ -25,8 +25,10 @@ The components part of this file is arranged following our storybook page (https
 ## Core
 
 ### Alert
-- Sticky alert now has spacing between the top and sides of the page.
-- The previously deprecated property `onClick` has been removed and can no longer be used. Instead, use `clickableTextProps`.
+- 👁‍🗨 Sticky alert now has spacing between the top and sides of the page.
+- 🆕 The previously deprecated property `onClick` has been removed and can no longer be used. Instead, use `clickableTextProps`.
+- Class names for alert have been adjusted. Now all alerts have the class name "iui-alert" rather than the status type being part of the class name (eg. 'iui-alert-informational', 'iui-alert-positive'). The information for the status types is now in the data attribute `data-iui-status`. Instead of `classname = "iui-alert-positive"` it is now `classname = "iui-alert" data-iui-status= "positive"`.
+- Class names for alert style type (eg. 'iui-sticky') have been converted into data attributes under the attribute name `data-iui-variant`. Instead of `classname = "iui-sticky"` it is now `data-iui-variant = "sticky"`.
 
 ## Avatar
 - See `UserIcon`.
@@ -77,8 +79,12 @@ The components part of this file is arranged following our storybook page (https
 ### Surface
 
 ### Table
+- Added property `isLoading` to table rows.
+- Added counter to paginated tables that shows how many rows have been selected if multi-selection mode is enabled.
 
 ### Tabs
+- 🆕 The previously deprecated `HorizontalTab` has been removed and can no longer be used. `Tab` should be used instead.
+- 🆕 The previously deprecated `HorizontalTabProps` has been removed and can no longer be used. `TabProps` should be used instead.
 
 ### Tag
 
@@ -163,8 +169,8 @@ The components part of this file is arranged following our storybook page (https
 ## Input
 
 ### Checkbox
-- The previously deprecated property `checkmarkClassName` has been removed and can no longer be used. This is applied on the actual checkbox `<input>` element. The checkmark has been moved into a pseudo-element.
-- The previously deprecated property `checkmarkStyle` has been removed and can no longer be used. This is applied on the actual checkbox `<input>` element. The checkmark has been moved into a pseudo-element.
+- 🆕 The previously deprecated property `checkmarkClassName` has been removed and can no longer be used. This is applied on the actual checkbox `<input>` element. The checkmark has been moved into a pseudo-element.
+- 🆕 The previously deprecated property `checkmarkStyle` has been removed and can no longer be used. This is applied on the actual checkbox `<input>` element. The checkmark has been moved into a pseudo-element.
 
 ### Fieldset
 
@@ -179,8 +185,8 @@ The components part of this file is arranged following our storybook page (https
 ### LabeledTextarea
 
 ### Radio
-- The previously deprecated property `checkmarkClassName` has been removed and can no longer be used. This is applied on the actual radio `<input>` element. The checkmark has been moved into a pseudo-element.
-- The previously deprecated property `checkmarkStyle` has been removed and can no longer be used. This is applied on the actual radio `<input>` element. The checkmark has been moved into a pseudo-element.
+- 🆕 The previously deprecated property `checkmarkClassName` has been removed and can no longer be used. This is applied on the actual radio `<input>` element. The checkmark has been moved into a pseudo-element.
+- 🆕 The previously deprecated property `checkmarkStyle` has been removed and can no longer be used. This is applied on the actual radio `<input>` element. The checkmark has been moved into a pseudo-element.
 
 ### RadioTileGroup
 
