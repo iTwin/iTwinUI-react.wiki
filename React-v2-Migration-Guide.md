@@ -109,6 +109,50 @@ $iui-color-background-negative-overlay > --iui-color-background-negative-hover
 Opacity
 $iui-opacity-1 through -6 are the same but in css variables
 
+New Variables
+--iui-color-background-accent-muted
+--iui-color-background-informational-muted
+--iui-color-background-positive-muted
+--iui-color-background-warning-muted
+--iui-color-background-negative-muted
+
+--iui-color-background-transparent-hover (used by borderless buttons for hover)
+
+$iui-text-color > --iui-color-text
+$iui-text-color-muted > --iui-color-text-muted
+$iui-text-color-placeholder > --iui-color-text-disabled (confusing, clarify???)
+
+New Variables
+
+--iui-color-text-hover
+--iui-color-text-accent
+--iui-color-text-accent-hover
+--iui-color-text-informational
+--iui-color-text-informational-hover
+--iui-color-text-positive
+--iui-color-text-positive-hover
+--iui-color-text-warning
+--iui-color-text-warning-hover
+--iui-color-text-negative
+--iui-color-text-negative-hover
+
+$iui-icons-color > --iui-color-icon-muted
+$iui-icons-color-actionable > --iui-color-icon
+$iui-icons-color-actionable-hover > --iui-color-icon-hover
+
+--iui-color-icon-muted-hover *new variables
+
+$iui-icons-color-actionable-disabled > --iui-color-icon-disabled
+$iui-icons-color-primary > --iui-color-icon-accent or --iui-color-icon-informational
+$iui-icons-color-positive > --iui-color-icon-positive
+$iui-icons-color-warning > --iui-color-icon-warning
+$iui-icons-color-negative > --iui-color-icon-negative
+
+
+
+
+
+
 
 
 
