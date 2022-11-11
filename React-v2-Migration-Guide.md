@@ -16,12 +16,17 @@ This wiki page is to document all of the changes occurring to iTwinUI-react with
 
 
 ## Dependencies
-- iTwinUI-react v2 depends on iTwinUI CSS version 1 (“@itwin/itwinui-css”: “1.0.0”) and on the new iTwinUI variables package version 1 (“@itwinui/itwinui-variables”: “0.3.0”).
+- iTwinUI-react v2 depends on iTwinUI-CSS v1 (“@itwin/itwinui-css”: “1.0.0”) and on the new iTwinUI variables package v1 (“@itwinui/itwinui-variables”: “1.0.0”). (??? Fill the correct version number, maybe put 1.x.x)
 - The dependency for the icons package ("@itwin/itwinui-icons-react") has been removed. SVGs are now accessed through the "icons" folder in the "utils" folder.
 
 
 ## Variables
 
+We've replaced sass variables with CSS variables
+
+- `$iui-color-dataviz-*` have been removed (??? Think what is the recommended alternative, maybe they can provide themselves, but that could be dangerous.)
+- `$iui-color-system-*` have been removed
+- `$iui-baseline` is removed, the closest variable would be `--iui-size-s` (12px)
 
 # Components 
 The components part of this file is arranged following our storybook page (https://itwin.github.io/iTwinUI-react/?path=/story/overview--page).
