@@ -83,8 +83,11 @@ The components part of this file is arranged following our storybook page (https
 - Added counter to paginated tables that shows how many rows have been selected if multi-selection mode is enabled.
 
 ### Tabs
+> __Note__ Related to `Tab` (singular)
 - 🆕 The previously deprecated `HorizontalTab` has been removed and can no longer be used. `Tab` should be used instead.
 - 🆕 The previously deprecated `HorizontalTabProps` has been removed and can no longer be used. `TabProps` should be used instead.
+> __Note__ Related to `Tabs` (plural, container)
+- 
 
 ### Tag
 
