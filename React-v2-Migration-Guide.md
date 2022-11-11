@@ -11,7 +11,8 @@ This wiki page is to document all of the changes occurring to iTwinUI-react with
 - We have officially ended support of Internet Explorer. If you still need IE support, please contact the team or make an issue.
 
 ## Dependencies
-- iTwinUI-react v2 depends on iTwinUI CSS version 1 (“@itwin/itwinui-css”: “1.0.0”) and on the new iTwinUI variables package version 1 (“@itwinui/itwinui-variables”: “0.3.0”)
+- iTwinUI-react v2 depends on iTwinUI CSS version 1 (“@itwin/itwinui-css”: “1.0.0”) and on the new iTwinUI variables package version 1 (“@itwinui/itwinui-variables”: “0.3.0”).
+- The dependency for the icons package ("@itwin/itwinui-icons-react") has been removed. SVGs are now accessed through the "icons" folder in the "utils" folder.
 
 
 ## Variables
@@ -157,7 +158,7 @@ The components part of this file is arranged following our storybook page (https
 
 ### SplitButton
 - The class name "iui-button-split-menu" is now "iui-button-split".
-- The html formatting has changed. Previously `SplitButton` was formatted with `<span> <div> <Button/> </div> <div> <DropdownMenu/> </div> </span>` but now the '<div>'s have been dropped so that the formatting is now `<span <Button/> <DropdownMenu/> </span>`.
+- The html formatting has changed. Previously `SplitButton` was formatted with `<span> <div> <Button/> </div> <div> <DropdownMenu/> </div> </span>` but now the divs have been dropped so that the formatting is now `<span <Button/> <DropdownMenu/> </span>`.
 
 ## Input
 
@@ -178,6 +179,8 @@ The components part of this file is arranged following our storybook page (https
 ### LabeledTextarea
 
 ### Radio
+- The previously deprecated property `checkmarkClassName` has been removed and can no longer be used. This is applied on the actual radio `<input>` element. The checkmark has been moved into a pseudo-element.
+- The previously deprecated property `checkmarkStyle` has been removed and can no longer be used. This is applied on the actual radio `<input>` element. The checkmark has been moved into a pseudo-element.
 
 ### RadioTileGroup
 
