@@ -6,9 +6,14 @@ This wiki page is to document all of the changes occurring to iTwinUI-react with
 - 🆕 signifies a change that needs to be updated by users (includes component name, structure, and property changes)
 
 # General
-- 👁‍🗨 Font has changed to prefer 'Noto Sans'.
-- 👁‍🗨 Line height has changed from 11px to 12px.
+- 👁‍🗨 Font has changed to prefer 'Noto Sans'
+  - Monospace font now uses Noto Sans Mono ([Change](https://github.com/iTwin/iTwinUI/blob/839bd5929362cba96fb8d82bf2ce369e0bc6a441/packages/itwinui-variables/src/typography.scss#L6))
+- 👁‍🗨 Line height has changed from 22px to `--iui-size-l` (24px).
 - We have officially ended support of Internet Explorer. If you still need IE support, please contact the team or make an issue.
+- 👁‍🗨 All four themes's colors have been updated: 
+  - Base theme meets WCAG AA
+  - High contrast theme meets WCAG AAA
+
 
 ## Dependencies
 - iTwinUI-react v2 depends on iTwinUI CSS version 1 (“@itwin/itwinui-css”: “1.0.0”) and on the new iTwinUI variables package version 1 (“@itwinui/itwinui-variables”: “0.3.0”).
