@@ -8,7 +8,7 @@ This wiki page is to document all of the changes occurring to iTwinUI-react with
 # General
 - 👁‍🗨 Font has changed to prefer 'Noto Sans'
   - Monospace font now uses Noto Sans Mono ([Change](https://github.com/iTwin/iTwinUI/blob/839bd5929362cba96fb8d82bf2ce369e0bc6a441/packages/itwinui-variables/src/typography.scss#L6))
-- 👁‍🗨 Line height has changed from 22px to `--iui-size-l` (24px).
+- 👁‍🗨 Line height has changed from 22px to `--iui-size-l` (24px). This change visually affects most, if not all, components.
 - We have officially ended support of Internet Explorer. If you still need IE support, please contact the team or make an issue.
 - 👁‍🗨 All four themes's colors have been updated: 
   - Base theme meets WCAG AA
@@ -174,11 +174,6 @@ Inputs:
 $iui-color-foreground-body-x > --iui-color-border-foreground and --iui-color-border-foreground-hover
 $iui-color-foreground-body-invert doesn't exist anymore
 
-
-
-
-
-
 # Components 
 The components part of this file is arranged following our storybook page (https://itwin.github.io/iTwinUI-react/?path=/story/overview--page).
 
@@ -186,13 +181,17 @@ The components part of this file is arranged following our storybook page (https
 ## Core
 
 ### Alert
-- 👁‍🗨 Sticky alert now has spacing between the top and sides of the page.
+- 👁‍🗨 Sticky alert positioning changed from absolute to sticky. -now has spacing between the top and sides of the page.- ???????
 - 🆕 The previously deprecated property `onClick` has been removed and can no longer be used. Instead, use `clickableTextProps`.
-- Class names for alert have been adjusted. Now all alerts have the class name "iui-alert" rather than the status type being part of the class name (eg. 'iui-alert-informational', 'iui-alert-positive'). The information for the status types is now in the data attribute `data-iui-status`. Instead of `classname = "iui-alert-positive"` it is now `classname = "iui-alert" data-iui-status= "positive"`.
+- Class names for alert status type (eg. 'iui-alert-informational', 'iui-alert-positive') have been converted into data attributes under the attribute name `data-iui-status`. Instead of `classname = "iui-alert-positive"` it is now `classname = "iui-alert" data-iui-status= "positive"`.
 - Class names for alert style type (eg. 'iui-sticky') have been converted into data attributes under the attribute name `data-iui-variant`. Instead of `classname = "iui-sticky"` it is now `data-iui-variant = "sticky"`.
+- 👁‍🗨 Alert visuals have changed to meet accessibility requirements. The orange color for warning needed to be changed to a dark color (brown), which wasn't pretty.
 
 ## Avatar
-- See `UserIcon`.
+- `UserIcon` has been deprecated in favor of `Avatar`.
+- `UserIconProps` has been deprecated in favor of `AvatarProps`.
+- `UserIconStatus` has been deprecated in favor of `AvatarStatus`.
+- Class names have been altered: 'iui-user-icon' is now 'iui-avatar', 'iui-user-icon-list' is now 'iui-avatar-list', and 'iui-user-icon-count' is now 'iui-avatar-count'.
 
 ### Badge
 - IE support has ended and can affect this component.
@@ -265,10 +264,7 @@ The components part of this file is arranged following our storybook page (https
 ### Tree
 
 ### UserIcon
-- `UserIcon` has been deprecated in favor of `Avatar`.
-- `UserIconProps` has been deprecated in favor of `AvatarProps`.
-- `UserIconStatus` has been deprecated in favor of `AvatarStatus`.
-- Class names have been altered: 'iui-user-icon' is now 'iui-avatar', 'iui-user-icon-list' is now 'iui-avatar-list', and 'iui-user-icon-count' is now 'iui-avatar-count'.
+- See `Avatar`. 
 
 ### UserIconGroup
 - `UserIconGroup` has been deprecated in favor of `AvatarGroup`.
