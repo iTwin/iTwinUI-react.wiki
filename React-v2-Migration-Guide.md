@@ -187,102 +187,132 @@ The components part of this file is arranged following our storybook page (https
 - Class names for alert style type (eg. 'iui-sticky') have been converted into data attributes under the attribute name `data-iui-variant`. Instead of `classname = "iui-sticky"` it is now `data-iui-variant = "sticky"`.
 - 👁‍🗨 Alert visuals have changed to meet accessibility requirements. The orange color for warning needed to be changed to a dark color (brown), which wasn't pretty.
 
-## Avatar
+### Avatar
 - `UserIcon` has been deprecated in favor of `Avatar`.
 - `UserIconProps` has been deprecated in favor of `AvatarProps`.
 - `UserIconStatus` has been deprecated in favor of `AvatarStatus`.
 - Class names have been altered: 'iui-user-icon' is now 'iui-avatar', 'iui-user-icon-list' is now 'iui-avatar-list', and 'iui-user-icon-count' is now 'iui-avatar-count'.
 
+### AvatarGroup
+- `UserIconGroup` has been deprecated in favor of `AvatarGroup`.
+- `UserIconGroupProps` has been deprecated in favor of `AvatarGroupProps`.
+
 ### Badge
-- IE support has ended and can affect this component.
 
 ### Breadcrumbs
+- maybe something
 
 ### Carousel
+- no major changes
 
 ### ColorPicker
-- IE support has ended and can affect this component.
 
 ### ComboBox
 - The virtualized combobox menu has had the max height (of 315) removed.
 - The virtualized combobox menu now applies a class name of 'iui-scroll' to the menu. This is also where class names can now be applied to the virtualized combobox menu.
 
 ### DatePicker
+- no major changes
 
 ### Dialog
-- 
+- no major changes
 
 ### DropdownMenu
+- css changes?
 
 ### ErrorPage
+- react changes, html changes ****
+- deprecated, now called non ideal state
 
 ### ExpandableBlock
+- no major changes
 
 ### FileUpload
+- no major changes
 
 ### Footer
+- no major changes
 
 ### Header
 - The property `userIcon` has been deprecated. Avatars (previously user icons) can now be part of the `actions` property list.
+- Class names have been altered: ***get from css v1 migration guide
 
 ### InformationalPanel
+- no major changes
 
 ### Modal
+- dialog???
 
 ### SideNavigation
+- 👁‍🗨 more significant visual changes
 
 ### SkipToContentLink
+- no major changes
 
 ### Stepper
-- See `Wizard`.
+- [See `Wizard`.](#user-content-wizard)
 
 ### Surface
+- no major changes
 
 ### Table
 - Added property `isLoading` to table rows.
 - Added counter to paginated tables that shows how many rows have been selected if multi-selection mode is enabled.
+- ask Adam *******
+- visual styling for disabled and loading are the same acress Table, Checkbox, and Tile ****** add note in checkbox and tile
 
 ### Tabs
 > __Note__ Related to `Tab` (singular)
 - 🆕 The previously deprecated `HorizontalTab` has been removed and can no longer be used. `Tab` should be used instead.
 - 🆕 The previously deprecated `HorizontalTabProps` has been removed and can no longer be used. `TabProps` should be used instead.
 > __Note__ Related to `Tabs` (plural, container)
-- 
+- *******
 
 ### Tag
+- no major changes
 
 ### TagContainer
+- no major changes
 
 ### Tile
+- status ******
+- isloading ******
+- isdisabled ******
 
 ### TimePicker
+- no major changes
 
 ### Toasts
+- significant visual changes. 
+- toasts can be in different corners. Is it in this release of react? ?????? **** check for modal/dialog also
 
 ### Tooltip
+- no major changes
 
 ### Tree
+- no longer transparent, has background
 
 ### UserIcon
-- See `Avatar`. 
+- [See `Avatar`.](#user-content-avatar)
 
 ### UserIconGroup
-- `UserIconGroup` has been deprecated in favor of `AvatarGroup`.
-- `UserIconGroupProps` has been deprecated in favor of `AvatarGroupProps`.
+- [See `AvatarGroup`.](#user-content-avatar-group) *SWAP BACK*
 
 ### Wizard
 - `Wizard` has been deprecated in favor of `Stepper` and `WorkflowDiagram`. `Stepper` is used for the ‘basic’ and ‘long’ types of wizard. `WorkflowDiagram` is used for the ‘workflow’ type of wizard. Continue using property `type` for `Stepper`. `WorkflowDiagram` has no property `type` as there is only one type – workflow.
 - `WizardProps` has been deprecated in favor of `StepperProps` and `WorkflowDiagramProps`.
-- `WizardLocalization` has been deprecated in favor of `StepperLocalization` and `Workflow ??????
+- `WizardLocalization` has been deprecated in favor of `StepperLocalization`.
 
 ### WorkflowDiagram
-- See `Wizard`.
+- [See `Wizard`.](#user-content-wizard)
 
 ## Typography
 
 ### Anchor
+- no major changes
 
 ### Blockquote
+- no major changes
 
 ### Body
 
@@ -293,6 +323,7 @@ The components part of this file is arranged following our storybook page (https
 ### Keyboard Key
 
 ### Label
+- disabled labels now have a different text color and appear gray and are visually different from regular labels
 
 ### Leading
 
@@ -301,6 +332,7 @@ The components part of this file is arranged following our storybook page (https
 ### Subheading
 
 ### Text
+- deprecation/consolidation **************
 
 ### Title
 
@@ -309,6 +341,8 @@ The components part of this file is arranged following our storybook page (https
 - Class names for style type (eg. 'iui-cta', 'iui-high-visibility') have been converted into data attributes under the attribute name `data-iui-variant`. Instead of `classname = "iui-cta"` it is now `data-iui-variant = "cta"`.
 - Class names for button size (eg. 'iui-small') have been converted into data attributes under the attribute name `data-iui-size`. Instead of `classname = "iui-small"` it is now `data-iui-size= "small"`.
 - The class name for active buttons ('iui-active') has been converted into a data attribute under the attribute name `data-iui-active`. Instead of `classname = "iui-active"` it is now `data-iui-active = "true"`.
+
+look at v1 for html and class name changes **********
 
 ### Button
 - The class name "iui-button-label" has been removed from the `span` that surrounds a buttons's children.
@@ -333,12 +367,16 @@ The components part of this file is arranged following our storybook page (https
 - 🆕 The previously deprecated property `checkmarkStyle` has been removed and can no longer be used. This is applied on the actual checkbox `<input>` element. The checkmark has been moved into a pseudo-element.
 
 ### Fieldset
+- no major changes
 
 ### Input
+- "iui-textarea" is removed, now just "iui-input" class modifiers are using attributes *************
 
 ### InputGroup
+- class name changes ????
 
 ### LabeledInput
+- no major changes
 
 ### LabeledSelect
 
@@ -353,8 +391,10 @@ The components part of this file is arranged following our storybook page (https
 ### Select
 
 ### Slider
+- check for changes, may've gone into main
 
 ### Textarea
+- now iui-input
 
 ### ToggleSwitch
 
