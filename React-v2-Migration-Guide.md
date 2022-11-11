@@ -28,6 +28,10 @@ We've replaced sass variables with CSS variables
 - `$iui-color-system-*` have been removed
 - `$iui-baseline` is removed, the closest variable would be `--iui-size-s` (12px)
 
+- `$iui-elevation-0` is now `--iui-shadow-0`
+- 
+- `--iui-shadow-0`
+
 # Components 
 The components part of this file is arranged following our storybook page (https://itwin.github.io/iTwinUI-react/?path=/story/overview--page).
 
