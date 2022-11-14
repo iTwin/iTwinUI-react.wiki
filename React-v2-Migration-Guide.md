@@ -3,16 +3,15 @@
 This wiki page is to document all of the changes occurring to iTwinUI-react with the upcoming version 2. This includes things like component name changes, component structure changes, visual changes, file renames and moves, and deprecation. You can see the changes made to iTwinUI (CSS) recently for CSS v1 at https://github.com/iTwin/iTwinUI/wiki/v1-Migration-guide.
 
 - 👁‍🗨 signifies a visual change
-- 🆕 signifies a change that needs to be updated by users (includes component name, structure, and property changes)
+- ❗ signifies a change that needs to be updated by users (includes component name, structure, and property changes)
 
 # General
-- 👁‍🗨 Font has changed to prefer 'Noto Sans'
-  - Monospace font now uses Noto Sans Mono ([Change](https://github.com/iTwin/iTwinUI/blob/839bd5929362cba96fb8d82bf2ce369e0bc6a441/packages/itwinui-variables/src/typography.scss#L6))
-- 👁‍🗨 Line height has changed from 22px to `--iui-size-l` (24px). This change visually affects most, if not all, components.
 - We have officially ended support of Internet Explorer. If you still need IE support, please contact the team or make an issue.
-- 👁‍🗨 All four themes's colors have been updated: 
-  - Base theme meets WCAG AA
-  - High contrast theme meets WCAG AAA
+- 👁‍🗨 The prioritized font has changed. The sans font now prioritizes 'Noto Sans' and the mono font now prioritizes 'Noto Sans Mono'. The previous fonts have not been deprecated. [See the updated list here.](https://github.com/iTwin/iTwinUI/blob/839bd5929362cba96fb8d82bf2ce369e0bc6a441/packages/itwinui-variables/src/typography.scss#L6)
+- 👁‍🗨 Line height has changed from 22px to `--iui-size-l` (24px). This change visually affects most components.
+- 👁‍🗨 All four theme colors have been updated.
+  - The base themes (light and dark) meet [WCAG AA contrast score](https://www.w3.org/WAI/WCAG2AA-Conformance).
+  - The high contrast themes (high contrast light and high contrast dark) meet [WCAG AAA contrast score](https://www.w3.org/WAI/WCAG2AAA-Conformance).
 
 
 ## Dependencies
@@ -21,12 +20,12 @@ This wiki page is to document all of the changes occurring to iTwinUI-react with
 
 
 ## Variables
+SASS variables (in the format `$iui-variable-name`) have been replaced with CSS variables (in the format `--iui-variable-name`). Many of the variable names have been changed to better communicate their use. Additionally, some variables have been removed entirely, some new variables have been added, and some variables have significantly changed their usage and don't have one-to-one counterparts.
 
-We've replaced sass variables with CSS variables
-
-- `$iui-color-dataviz-*` have been removed (??? Think what is the recommended alternative, maybe they can provide themselves, but that could be dangerous.)
-- `$iui-color-system-*` have been removed
-- `$iui-baseline` is removed, the closest variable would be `--iui-size-s` (12px)
+### Colors
+- `$iui-color-dataviz-*` have been removed as iTwinUI is not using these variables. To continue using the colors
+- `$iui-color-system-*` have been removed as iTwinUI is not using these variables. To continue using the colors, 
+- `$iui-baseline` has been removed. The closest variable is `--iui-size-s` (12px). Line height was also changed from 22px to 24px, so 12px would be half of line height.
 
 $iui-elevation-color > --iui-shadow-color
 - `$iui-elevation-0` > `--iui-shadow-0`
