@@ -26,9 +26,9 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
 - `Tab` (singular)
   - ❗ The previously deprecated `HorizontalTab` has been removed and can no longer be used. Use `Tab` instead.
   - ❗ The previously deprecated `HorizontalTabProps` has been removed and can no longer be used. Use `TabProps` instead.
-- `Checkbox`
-  - ❗ The previously deprecated property `checkmarkClassName` has been removed and can no longer be used. This is applied on the actual checkbox `<input>` element. The checkmark has been moved into a pseudo-element.
-  - ❗ The previously deprecated property `checkmarkStyle` has been removed and can no longer be used. This is applied on the actual checkbox `<input>` element. The checkmark has been moved into a pseudo-element.
+- `Checkbox` and `Radio`
+  - ❗ The previously deprecated property `checkmarkClassName` has been removed and can no longer be used. This is applied on the actual checkbox/radio `<input>` element. The checkmark has been moved into a pseudo-element.
+  - ❗ The previously deprecated property `checkmarkStyle` has been removed and can no longer be used. This is applied on the actual checkbox/radio `<input>` element. The checkmark has been moved into a pseudo-element.
 
 ## Deprecations
 - `UserIcon` has been deprecated and is now called `Avatar`.
@@ -57,6 +57,8 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
   - Class names for style type (eg. 'iui-cta', 'iui-high-visibility') have been converted into data attributes under the attribute name `data-iui-variant`. Instead of `classname = "iui-cta"` it is now `data-iui-variant = "cta"`.
   - Class names for button size (eg. 'iui-small') have been converted into data attributes under the attribute name `data-iui-size`. Instead of `classname = "iui-small"` it is now `data-iui-size= "small"`.
   - The class name for active buttons ('iui-active') has been converted into a data attribute under the attribute name `data-iui-active`. Instead of `classname = "iui-active"` it is now `data-iui-active = "true"`.
+- `Button`
+  - The class name "iui-button-label" has been removed from the `span` that surrounds a buttons's children.
 - `SplitButton`
   - The html formatting has changed. Previously `SplitButton` was formatted with `<span> <div> <Button/> </div> <div> <DropdownMenu/> </div> </span>` but now the divs have been dropped so that the formatting is now `<span <Button/> <DropdownMenu/> </span>`.
 
@@ -87,9 +89,6 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
 - The virtualized combobox menu has had the max height (of 315) removed.
 - The virtualized combobox menu now applies a class name of 'iui-scroll' to the menu. This is also where class names can now be applied to the virtualized combobox menu.
 
-
-### DropdownMenu
-- css changes?
 
 ### ErrorPage
 - react changes, html changes ****
@@ -124,57 +123,14 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
 ### Button
 - The class name "iui-button-label" has been removed from the `span` that surrounds a buttons's children.
 
-### ButtonGroup
-
-### DropdownButton
-
-### IconButton
-
-### IdeasButton
-
 ### SplitButton
 - The html formatting has changed. Previously `SplitButton` was formatted with `<span> <div> <Button/> </div> <div> <DropdownMenu/> </div> </span>` but now the divs have been dropped so that the formatting is now `<span <Button/> <DropdownMenu/> </span>`.
 
 ## Input
 
-### Checkbox
-- 🆕 The previously deprecated property `checkmarkClassName` has been removed and can no longer be used. This is applied on the actual checkbox `<input>` element. The checkmark has been moved into a pseudo-element.
-- 🆕 The previously deprecated property `checkmarkStyle` has been removed and can no longer be used. This is applied on the actual checkbox `<input>` element. The checkmark has been moved into a pseudo-element.
-
-### Fieldset
-- no major changes
-
 ### Input
 - "iui-textarea" is removed, now just "iui-input" class modifiers are using attributes *************
 
-### InputGroup
-- class name changes ????
-
-### LabeledInput
-- no major changes
-
-### LabeledSelect
-
-### LabeledTextarea
-
-### Radio
-- 🆕 The previously deprecated property `checkmarkClassName` has been removed and can no longer be used. This is applied on the actual radio `<input>` element. The checkmark has been moved into a pseudo-element.
-- 🆕 The previously deprecated property `checkmarkStyle` has been removed and can no longer be used. This is applied on the actual radio `<input>` element. The checkmark has been moved into a pseudo-element.
-
-### RadioTileGroup
-
-### Select
-
-### Slider
-- check for changes, may've gone into main
 
 ### Textarea
 - now iui-input
-
-### ToggleSwitch
-
-## Progress Indicators
-
-### ProgressLinear
-
-### ProgressRadial
