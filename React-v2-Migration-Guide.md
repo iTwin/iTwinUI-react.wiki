@@ -21,75 +21,24 @@ This wiki page is to document all of the changes occurring to iTwinUI-react with
 ## Variables
 SASS variables (in the format `$iui-variable-name`) have been replaced with CSS variables (in the format `--iui-variable-name`). Many of the variable names have been changed to better communicate their use. Additionally, some variables have been removed entirely, some new variables have been added, and some variables have significantly changed their usage and don't have one-to-one counterparts. Variables not mentioned have not changed names and only need to be converted from SASS to CSS.
 
-- `$iui-color-dataviz-*` have been removed as iTwinUI is not using these variables. To continue using the colors
-- `$iui-color-system-*` have been removed as iTwinUI is not using these variables. To continue using the colors, 
-- `$iui-baseline` has been removed. The closest variable is `--iui-size-s` (12px). Line height was also changed from 22px to 24px, so 12px would be half of line height.
-
-- Elevation/Shadow Variables
-  - `$iui-elevation-0`   > `--iui-shadow-0`
-  - `$iui-elevation-2`   > `--iui-shadow-1`
-  - `$iui-elevation-4`   > `--iui-shadow-2`
-  - `$iui-elevation-8`   > `--iui-shadow-3`
-  - `$iui-elevation-16`  > `--iui-shadow-4`
-  - `$iui-elevation-24`  > `--iui-shadow-5`
-- Speed/Duration Variables
-  - $iui-speed-instant   > --iui-duration-0
-  - $iui-speed-fast      > --iui-duration-1
-  - $iui-speed           > --iui-duration-2
-  - $iui-speed-slow      > --iui-duration-3
-- Size Variables
-  - $iui-xxs   > --iui-size-3xs
-  - $iui-xs    > --iui-size-2xs
-  - $iui-s     > --iui-size-xs
-  - $iui-sm    > --iui-size-s
-  - $iui-m     > --iui-size-m
-  - $iui-l     > --iui-size-l
-  - $iui-xl    > --iui-size-xl
-  - $iui-xxl   > --iui-size-2xl
-  - $iui-3xl   > --iui-size-3xl
-- Border Radius Variables
-  - $iui-border-radius > --iui-border-radius-1
-- Component Variables
-  - $iui-component-offset has been removed. ??????replacement
-  - $iui-component-padding-vertical-small has been removed. ??????replacement
-  - $iui-component-padding-vertical-large has been removed. ????????replacement
-- Blur Variables
-  - $iui-blur-filter has been removed. ????????replacement
-- Typography
-  - $iui-sans        > --iui-font-sans
-  - $iui-monospace   > --iui-font-mono
-  - $iui-sans-fallback has been removed. ????????replacement
-  - $iui-font-family has been removed. ?????????replacement
-  - $iui-font-loaded-class has been removed. ?????????replacement
-  - Font Sizes
-    - $iui-font-size             > --iui-font-size-0
-    - $iui-font-size-small       > --iui-font-size-1
-    - $iui-font-size-leading     > --iui-font-size-2
-    - $iui-font-size-subheading  > --iui-font-size-3
-    - $iui-font-size-title       > --iui-font-size-4
-    - $iui-font-size-headline    > --iui-font-size-5
-
-- Theming
-$iui-color-background-1 > --iui-color-background
-$iui-color-background-2 > --iui-color-background-backdrop
-$iui-color-background-3 > if you're using these as backgrounds, you should consider changing to use --iui-color-background
-$iui-color-background-4 > if you're using this as a background, you should consider changing to use --iui-color-background
-$iui-color-background-5 > if you're using these as backgrounds, you should consider changing to use --iui-color-background
-
-zebra striping - --iui-color-background-zebra
-iui-color-background should use --iui-color-background-hover for hover state
-- $iui-color-background-1-overlay > --iui-color-background-hover
-$iui-color-background-backdrop should use --iui-color-background-backdrop-hover for hover state
-$iui-color-background-disabled should use --iui-color-background-disabled
+### Theming
+- Background Color Variables
+  - `$iui-color-background-1`   > `--iui-color-background`
+  - `$iui-color-background-2`   > `--iui-color-background-backdrop`
+  - `$iui-color-background-3`   > No counterpart - if you're using these as backgrounds, you should consider changing to use `--iui-color-background`.
+  - `$iui-color-background-4`   > No counterpart - if you're using this as a background, you should consider changing to use `--iui-color-background`.
+  - `$iui-color-background-5`   > No counterpart - if you're using these as backgrounds, you should consider changing to use `--iui-color-background`.
+- Use `--iui-color-background-zebra` for zebra striping.
+- Use `--iui-color-background-hover` for the hover state for `$iui-color-background`.
+- Use `--iui-color-background-backdrop-hover` for the hover state for `$iui-color-background-backdrop`.
+- $iui-color-background-1-overlay  > --iui-color-background-hover
+- $iui-color-background-disabled   > --iui-color-background-disabled
 
 $iui-color-background-primary > could be either --iui-color-background-informational or --iui-color-background-accent (currently bentleys default for accent is the same as informational, but to introduce branding colors you should replace -accent)
 $iui-color-background-primary-overlay > --iui-color-background-accent-hover or --iui-color-background-informational-hover (see above description)
 $iui-color-background-positive-overlay > --iui-color-background-positive-hover
 $iui-color-background-warning-overlay > --iui-color-background-warning-hover
 $iui-color-background-negative-overlay > --iui-color-background-negative-hover
-
-Opacity
-$iui-opacity-1 through -6 are the same but in css variables
 
 New Variables
 --iui-color-background-accent-muted
@@ -104,25 +53,26 @@ $iui-text-color > --iui-color-text
 $iui-text-color-muted > --iui-color-text-muted
 $iui-text-color-placeholder > --iui-color-text-disabled (confusing, clarify???)
 
-New Variables
-
---iui-color-text-hover
---iui-color-text-accent
---iui-color-text-accent-hover
---iui-color-text-informational
---iui-color-text-informational-hover
---iui-color-text-positive
---iui-color-text-positive-hover
---iui-color-text-warning
---iui-color-text-warning-hover
---iui-color-text-negative
---iui-color-text-negative-hover
+  - New Theme Variables
+    - `--iui-color-text-hover`
+    - `--iui-color-text-accent`
+    - `--iui-color-text-accent-hover`
+    - `--iui-color-text-informational`
+    - `--iui-color-text-informational-hover`
+    - `--iui-color-text-positive`
+    - `--iui-color-text-positive-hover`
+    - `--iui-color-text-warning`
+    - `--iui-color-text-warning-hover`
+    - `--iui-color-text-negative`
+    - `--iui-color-text-negative-hover`
+    - 
+    - 
 
 $iui-icons-color > --iui-color-icon-muted
 $iui-icons-color-actionable > --iui-color-icon
 $iui-icons-color-actionable-hover > --iui-color-icon-hover
 
---iui-color-icon-muted-hover *new variables
+`--iui-color-icon-muted-hover` * new variable
 
 $iui-icons-color-actionable-disabled > --iui-color-icon-disabled
 $iui-icons-color-primary > --iui-color-icon-accent or --iui-color-icon-informational
@@ -156,9 +106,58 @@ Inputs:
 $iui-color-foreground-body-x > --iui-color-border-foreground and --iui-color-border-foreground-hover
 $iui-color-foreground-body-invert doesn't exist anymore
 
-# Components 
-The components part of this file is arranged following our storybook page (https://itwin.github.io/iTwinUI-react/?path=/story/overview--page).
+### Other
 
+- `$iui-color-dataviz-*` have been removed as iTwinUI is not using these variables. To continue using the colors
+- `$iui-color-system-*` have been removed as iTwinUI is not using these variables. To continue using the colors, 
+- `$iui-baseline` has been removed. The closest variable is `--iui-size-s` (12px). Line height was also changed from 22px to 24px, so 12px would be half of line height.
+
+- Elevation/Shadow Variables
+  - `$iui-elevation-0`   > `--iui-shadow-0`
+  - `$iui-elevation-2`   > `--iui-shadow-1`
+  - `$iui-elevation-4`   > `--iui-shadow-2`
+  - `$iui-elevation-8`   > `--iui-shadow-3`
+  - `$iui-elevation-16`  > `--iui-shadow-4`
+  - `$iui-elevation-24`  > `--iui-shadow-5`
+- Speed/Duration Variables
+  - `$iui-speed-instant`   > `--iui-duration-0`
+  - `$iui-speed-fast`      > `--iui-duration-1`
+  - `$iui-speed`           > `--iui-duration-2`
+  - `$iui-speed-slow`      > `--iui-duration-3`
+- Size Variables
+  - `$iui-xxs`   > `--iui-size-3xs`
+  - `$iui-xs`    > `--iui-size-2xs`
+  - `$iui-s`     > `--iui-size-xs`
+  - `$iui-sm`    > `--iui-size-s`
+  - `$iui-m`     > `--iui-size-m`
+  - `$iui-l`     > `--iui-size-l`
+  - `$iui-xl`    > `--iui-size-xl`
+  - `$iui-xxl`   > `--iui-size-2xl`
+  - `$iui-3xl`   > `--iui-size-3xl`
+- Border Radius Variables
+  - `$iui-border-radius` > `--iui-border-radius-1`
+- Component Variables
+  - `$iui-component-offset` has been removed. ??????replacement
+  - `$iui-component-padding-vertical-small` has been removed. ??????replacement
+  - `$iui-component-padding-vertical-large` has been removed. ????????replacement
+- Blur Variables
+  - `$iui-blur-filter` has been removed. ????????replacement
+- Typography
+  - `$iui-sans`        > `--iui-font-sans`
+  - `$iui-monospace`   > `--iui-font-mono`
+  - `$iui-sans-fallback` has been removed. ????????replacement
+  - `$iui-font-family` has been removed. ?????????replacement
+  - `$iui-font-loaded-class` has been removed. ?????????replacement
+  - Font Size Variables
+    - `$iui-font-size`             > `--iui-font-size-0`
+    - `$iui-font-size-small`       > `--iui-font-size-1`
+    - `$iui-font-size-leading`     > `--iui-font-size-2`
+    - `$iui-font-size-subheading`  > `--iui-font-size-3`
+    - `$iui-font-size-title`       > `--iui-font-size-4`
+    - `$iui-font-size-headline`    > `--iui-font-size-5`
+
+# Components
+The components part of this file is arranged following our [storybook page](https://itwin.github.io/iTwinUI-react/?path=/story/overview--page).
 
 ## Core
 
