@@ -42,6 +42,13 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
   - `HorizontalTabs` > `Tabs` (defaults to horizontal, but can also use property `orientation = 'horizontal'`)
   - `VerticalTabs` > `Tabs` with property `orientation = 'vertical'`
   - `HorizontalTabsProps` and `VerticalTabsProps` > `TabsProps`
+- Typography - Several text components have been deprecated. Use `Text` with the appropriate properties.
+  - `Headline` > `Text` with property `variant = 'headline'`
+  - `Title` > `Text` with property `variant = 'title'`
+  - `Subheading` > `Text` with property `variant = 'subheading'`
+  - `Leading` > `Text` with property `variant = 'leading'`
+  - `Body` > `Text` with property `variant = 'body'`
+  - `Small` > `Text` with property `variant = 'small'`
 - `UserIcon` has been deprecated and is now called `Avatar`.
   - `UserIcon` > `Avatar`
   - `UserIconProps` > `AvatarProps`
