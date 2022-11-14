@@ -21,13 +21,23 @@ This wiki page is to document all of the changes occurring to iTwinUI-react with
 To see examples of the components, visit the [storybook page](https://itwin.github.io/iTwinUI-react/?path=/story/overview--page).
 
 ## Breaking Changes
-- ❗ `Alert`: The previously deprecated property `onClick` has been removed and can no longer be used. Instead, use `clickableTextProps`.
+- `Alert`
+  - ❗ The previously deprecated property `onClick` has been removed and can no longer be used. Instead, use `clickableTextProps`.
+- `Tab` (singular)
+  - ❗ The previously deprecated `HorizontalTab` has been removed and can no longer be used. Use `Tab` instead.
+  - ❗ The previously deprecated `HorizontalTabProps` has been removed and can no longer be used. Use `TabProps` instead.
 
 ## Deprecations
-- `UserIcon`
+- `UserIcon` has been deprecated and is now called `Avatar`.
   - `UserIcon` > `Avatar`
   - `UserIconProps` > `AvatarProps`
   - `UserIconStatus` > `AvatarStatus`
+- `UserIconGroup` has been deprecated and is now called `AvatarGroup`.
+  - `UserIconGroup` > `AvatarGroup`
+  - `UserIconGroupProps` > `AvatarGroupProps`
+- `Header`
+  - The property `userIcon` has been deprecated. Avatars (previously user icons) can now be part of the `actions` property list.
+
 
 ## Significant Visual Changes
 - 👁‍🗨 `Alert`: Visuals have changed to meet accessibility requirements.
@@ -38,6 +48,30 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
   - Class names for alert status type (eg. 'iui-alert-informational', 'iui-alert-positive') have been converted into data attributes under the attribute name `data-iui-status`. Instead of `classname = "iui-alert-positive"` it is now `classname = "iui-alert" data-iui-status= "positive"`.
   - Class names for alert style type (eg. 'iui-sticky') have been converted into data attributes under the attribute name `data-iui-variant`. Instead of `classname = "iui-sticky"` it is now `data-iui-variant = "sticky"`.
 - `Avatar`: Class names have been altered: 'iui-user-icon' is now 'iui-avatar', 'iui-user-icon-list' is now 'iui-avatar-list', and 'iui-user-icon-count' is now 'iui-avatar-count'.
+
+## Added Features
+- `Table`
+  - Added property `isLoading` to table rows.
+  - Added counter to paginated tables that shows how many rows have been selected if multi-selection mode is enabled.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 ## Core
@@ -96,7 +130,6 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
 
 ### Header
 - The property `userIcon` has been deprecated. Avatars (previously user icons) can now be part of the `actions` property list.
-- Class names have been altered: ***get from css v1 migration guide
 
 ### InformationalPanel
 - no major changes
@@ -119,7 +152,6 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
 ### Table
 - Added property `isLoading` to table rows.
 - Added counter to paginated tables that shows how many rows have been selected if multi-selection mode is enabled.
-- ask Adam *******
 - visual styling for disabled and loading are the same acress Table, Checkbox, and Tile ****** add note in checkbox and tile
 
 ### Tabs
