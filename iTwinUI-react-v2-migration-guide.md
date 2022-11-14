@@ -31,6 +31,12 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
   - ❗ The previously deprecated property `checkmarkStyle` has been removed and can no longer be used. This is applied on the actual checkbox/radio `<input>` element. The checkmark has been moved into a pseudo-element.
 
 ## Deprecations
+- `Header`
+  - The property `userIcon` has been deprecated. Avatars (previously user icons) can now be part of the `actions` property list.
+- `Tabs` (plural, container) - `HorizontalTabs` and `VerticalTabs` have been deprecated. Use `Tabs` with the appropriate properties.
+  - `HorizontalTabs` > `Tabs` (defaults to horizontal, but can also use property `orientation = 'horizontal'`)
+  - `VerticalTabs` > `Tabs` with property `orientation = 'vertical'`
+  - `HorizontalTabsProps` and `VerticalTabsProps` > `TabsProps`
 - `UserIcon` has been deprecated and is now called `Avatar`.
   - `UserIcon` > `Avatar`
   - `UserIconProps` > `AvatarProps`
@@ -38,8 +44,6 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
 - `UserIconGroup` has been deprecated and is now called `AvatarGroup`.
   - `UserIconGroup` > `AvatarGroup`
   - `UserIconGroupProps` > `AvatarGroupProps`
-- `Header`
-  - The property `userIcon` has been deprecated. Avatars (previously user icons) can now be part of the `actions` property list.
 - `Wizard` has been deprecated and is now separated into `Stepper` and `WorkflowDiagram`. `Stepper` is used for the ‘basic’ and ‘long’ types of wizard. `WorkflowDiagram` is used for the ‘workflow’ type of wizard. Continue using property `type` for `Stepper`. `WorkflowDiagram` has no property `type` as there is only one type – workflow.
   - `Wizard` > `Stepper` or `WorkflowDiagram`
   - `WizardProps` > `StepperProps` or`WorkflowDiagramProps`
@@ -47,7 +51,10 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
 
 ## Significant Visual Changes
 - 👁‍🗨 `Alert`: Visuals have changed to meet accessibility requirements.
+- 👁‍🗨 `SideNavigation`: Visuals have changed around 
 - 👁‍🗨 `Table`, `Checkbox`, & `Tile`: Visual styling for disabled and loading are now the same across `Table`, `Checkbox`, and `Tile`.
+- 👁‍🗨 `Toast`: Visuals have changed.
+- 👁‍🗨 `Tree`: No longer transparent and has a background.
 
 ## Code Structure Changes
 - `Alert`
@@ -100,33 +107,18 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
 ### SideNavigation
 - 👁‍🗨 more significant visual changes
 
-
-> __Note__ Related to `Tabs` (plural, container)
-- *******
-
 ### Tile
 - status ******
 - isloading ******
 - isdisabled ******
 
 ### Toasts
-- significant visual changes. 
 - toasts can be in different corners. Is it in this release of react? ?????? **** check for modal/dialog also
 
-### Tree
-- no longer transparent, has background
 
 ### Text
 - deprecation/consolidation **************
 
-
-### Button
-- The class name "iui-button-label" has been removed from the `span` that surrounds a buttons's children.
-
-### SplitButton
-- The html formatting has changed. Previously `SplitButton` was formatted with `<span> <div> <Button/> </div> <div> <DropdownMenu/> </div> </span>` but now the divs have been dropped so that the formatting is now `<span <Button/> <DropdownMenu/> </span>`.
-
-## Input
 
 ### Input
 - "iui-textarea" is removed, now just "iui-input" class modifiers are using attributes *************
