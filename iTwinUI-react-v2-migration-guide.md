@@ -28,7 +28,7 @@ SASS variables (in the format `$iui-variable-name`) have been replaced with CSS 
   - `$iui-color-background-3`   > No counterpart - if you're using these as backgrounds, you should consider changing to use `--iui-color-background`.
   - `$iui-color-background-4`   > No counterpart - if you're using this as a background, you should consider changing to use `--iui-color-background`.
   - `$iui-color-background-5`   > No counterpart - if you're using these as backgrounds, you should consider changing to use `--iui-color-background`.
-  - If using `$iui-color-background-4` or `$iui-color-background-4` as a border:
+  - If using `$iui-color-background-4` or `$iui-color-background-5` as a border:
     - `$iui-color-background-4` > `--iui-color-border-subtle`
     - `$iui-color-background-5` > `--iui-color-border`
     - NEW Border Color Variable:  `--iui-color-border-disabled`
