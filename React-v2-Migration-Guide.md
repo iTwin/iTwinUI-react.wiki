@@ -28,6 +28,10 @@ SASS variables (in the format `$iui-variable-name`) have been replaced with CSS 
   - `$iui-color-background-3`   > No counterpart - if you're using these as backgrounds, you should consider changing to use `--iui-color-background`.
   - `$iui-color-background-4`   > No counterpart - if you're using this as a background, you should consider changing to use `--iui-color-background`.
   - `$iui-color-background-5`   > No counterpart - if you're using these as backgrounds, you should consider changing to use `--iui-color-background`.
+  - If using `$iui-color-background-4` or `$iui-color-background-4` as a border:
+    - `$iui-color-background-4` > `--iui-color-border-subtle`
+    - `$iui-color-background-5` > `--iui-color-border`
+    - NEW Border Color Variable:  `--iui-color-border-disabled`
   - Use `--iui-color-background-zebra` for zebra striping.
   - Use `--iui-color-background-hover` for the hover state for `$iui-color-background`.
   - Use `--iui-color-background-backdrop-hover` for the hover state for `$iui-color-background-backdrop`.
@@ -48,9 +52,9 @@ SASS variables (in the format `$iui-variable-name`) have been replaced with CSS 
     - `--iui-color-background-negative-muted`
   - `--iui-color-background-transparent-hover` (used by borderless buttons for hover)
 - Text Color Variables
-  - `$iui-text-color` > `--iui-color-text`
-  - `$iui-text-color-muted` > `--iui-color-text-muted`
-  - `$iui-text-color-placeholder` > --iui-color-text-disabled` (confusing, clarify???)
+  - `$iui-text-color`              > `--iui-color-text`
+  - `$iui-text-color-muted`        > `--iui-color-text-muted`
+  - `$iui-text-color-placeholder`  > --iui-color-text-disabled` (confusing, clarify???)
   - NEW Text Color Variables
     - `--iui-color-text-hover`
     - `--iui-color-text-accent`
@@ -64,42 +68,37 @@ SASS variables (in the format `$iui-variable-name`) have been replaced with CSS 
     - `--iui-color-text-negative`
     - `--iui-color-text-negative-hover`
 - Icons Color Variables
-  - `$iui-icons-color` > `--iui-color-icon-muted`
-  - `$iui-icons-color-actionable` > `--iui-color-icon`
-  - `$iui-icons-color-actionable-hover` > `--iui-color-icon-hover`
-  - `$iui-icons-color-actionable-disabled` > `--iui-color-icon-disabled`
-  - `$iui-icons-color-primary` > `--iui-color-icon-accent` or `--iui-color-icon-informational`
-  - `$iui-icons-color-positive` > `--iui-color-icon-positive`
-  - `$iui-icons-color-warning` > `--iui-color-icon-warning`
-  - `$iui-icons-color-negative` > `--iui-color-icon-negative`
+  - `$iui-icons-color`                       > `--iui-color-icon-muted`
+  - `$iui-icons-color-actionable`            > `--iui-color-icon`
+  - `$iui-icons-color-actionable-hover`      > `--iui-color-icon-hover`
+  - `$iui-icons-color-actionable-disabled`   > `--iui-color-icon-disabled`
+  - `$iui-icons-color-primary`               > `--iui-color-icon-accent` or `--iui-color-icon-informational`
+  - `$iui-icons-color-positive`              > `--iui-color-icon-positive`
+  - `$iui-icons-color-warning`               > `--iui-color-icon-warning`
+  - `$iui-icons-color-negative`              > `--iui-color-icon-negative`
   - NEW Icons Color Variables
     - `--iui-color-icon-muted-hover`
 - Foreground Color Variables
-$iui-color-foreground-accessory > --iui-color-white
-
-$iui-color-foreground-primary > --iui-color-icon or --iui-color-border or --iui-color-text-accent or --iui-color-text-informational (use relevant variable)
-$iui-color-foreground-positive > --iui-color-icon or --iui-color-border or --iui-color-text-positive (use relevant variable)
-$iui-color-foreground-warning> --iui-color-icon or --iui-color-border or --iui-color-text-warning(use relevant variable)
-$iui-color-foreground-negative > --iui-color-icon or --iui-color-border or --iui-color-text-negative  (use relevant variable)
-
---iui-color-foreground-body-rgb > --iui-color-foreground-hsl
-xxx > --iui-color-background-hsl *new variable
---iui-color-foreground-primary-rgb > --iui-color-accent-hsl or --iui-color-informational-hsl
---iui-color-foreground-positive-rgb > --iui-color-positive-hsl
---iui-color-foreground-warning-rgb > --iui-color-warning-hsl
---iui-color-foreground-negative-rgb > --iui-color-negative-hsl
-
-rgba( var(--iui-color-foreground-body-rgb), var(--iui-opacity-6) ) > hsl( var(--iui-color-foreground-hsl) / var(--iui-opacity-6) )
-
-If using $iui-color-background-4/5 as border:
-$iui-color-background-4 > --iui-color-border-subtle
-$iui-color-background-5 > --iui-color-border
-
---iui-color-border-disabled *new variable
-
-Inputs:
-$iui-color-foreground-body-x > --iui-color-border-foreground and --iui-color-border-foreground-hover
-$iui-color-foreground-body-invert doesn't exist anymore
+  - `$iui-color-foreground-accessory`  > `--iui-color-white`
+  - `$iui-color-foreground-primary`    > `--iui-color-icon` or `--iui-color-border` or `--iui-color-text-accent` or `--iui-color-text-informational`
+    - * Use relevant variable.
+  - `$iui-color-foreground-positive`   > `--iui-color-icon` or `--iui-color-border` or `--iui-color-text-positive`
+    - * Use relevant variable.
+  - `$iui-color-foreground-warning`    > `--iui-color-icon` or `--iui-color-border` or `--iui-color-text-warning`
+    - * Use relevant variable.
+  - `$iui-color-foreground-negative`   > `--iui-color-icon` or `--iui-color-border` or `--iui-color-text-negative`
+    - * Use relevant variable.
+  - `--iui-color-foreground-body-rgb`      > `--iui-color-foreground-hsl`
+  - NEW Foreground Color Variable:           `--iui-color-background-hsl`
+  - `--iui-color-foreground-primary-rgb`   > `--iui-color-accent-hsl` or `--iui-color-informational-hsl`
+  - `--iui-color-foreground-positive-rgb`  > `--iui-color-positive-hsl`
+  - `--iui-color-foreground-warning-rgb`   > `--iui-color-warning-hsl`
+  - `--iui-color-foreground-negative-rgb`  > `--iui-color-negative-hsl`
+  - RGBA usage should be converted to HSL.
+    - rgba( var(--iui-color-foreground-body-rgb), var(--iui-opacity-6) ) > hsl( var(--iui-color-foreground-hsl) / var(--iui-opacity-6) )
+  - For inputs:
+    - `$iui-color-foreground-body-x` > `--iui-color-border-foreground` and `--iui-color-border-foreground-hover`
+    - `$iui-color-foreground-body-invert` has been removed. ??????replacement
 
 ### Other
 
