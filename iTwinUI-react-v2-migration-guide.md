@@ -2,8 +2,8 @@
 
 This wiki page is to document all of the changes occurring to iTwinUI-react with the upcoming version 2. This includes things like component name changes, component structure changes, visual changes, file renames and moves, and deprecation. You can see the changes made to iTwinUI (CSS) recently for CSS v1 at https://github.com/iTwin/iTwinUI/wiki/v1-Migration-guide.
 
-- 👁‍🗨 signifies a visual change
-- ❗ signifies a change that needs to be updated by users (includes component name, structure, and property changes)
+- 👁‍🗨 signifies a significant visual change
+- ❗ signifies a breaking change that must be updated by users (includes component name, structure, and property changes)
 
 # General
 - We have officially ended support of Internet Explorer. If you still need IE support, please contact the team or make an issue.
@@ -13,22 +13,40 @@ This wiki page is to document all of the changes occurring to iTwinUI-react with
   - The base themes (light and dark) meet [WCAG AA contrast score](https://www.w3.org/WAI/WCAG2AA-Conformance).
   - The high contrast themes (high contrast light and high contrast dark) meet [WCAG AAA contrast score](https://www.w3.org/WAI/WCAG2AAA-Conformance).
 
-
 ## Dependencies
-- iTwinUI-react v2 (version 2) depends on iTwinUI-CSS v1 (version 1) (“@itwin/itwinui-css”: “1.x.x”) and on the new iTwinUI variables package v1 (version 1) (“@itwinui/itwinui-variables”: “1.x.x”).
+- iTwinUI-react v2 depends on iTwinUI-CSS v1 (“@itwin/itwinui-css”: “1.x.x”).
 - The dependency for the icons package ("@itwin/itwinui-icons-react") has been removed. SVGs are now accessed through the "icons" folder in the "utils" folder.
 
 # Components
-The components part of this file is arranged following our [storybook page](https://itwin.github.io/iTwinUI-react/?path=/story/overview--page).
+To see examples of the components, visit the [storybook page](https://itwin.github.io/iTwinUI-react/?path=/story/overview--page).
+
+## Breaking Changes
+- ❗ `Alert`: The previously deprecated property `onClick` has been removed and can no longer be used. Instead, use `clickableTextProps`.
+
+## Deprecations
+- `UserIcon`
+  - `UserIcon` > `Avatar`
+  - `UserIconProps` > `AvatarProps`
+  - `UserIconStatus` > `AvatarStatus`
+
+## Significant Visual Changes
+- 👁‍🗨 `Alert`: Visuals have changed to meet accessibility requirements.
+-
+
+## Code Structure Changes
+- `Alert`
+  - Class names for alert status type (eg. 'iui-alert-informational', 'iui-alert-positive') have been converted into data attributes under the attribute name `data-iui-status`. Instead of `classname = "iui-alert-positive"` it is now `classname = "iui-alert" data-iui-status= "positive"`.
+  - Class names for alert style type (eg. 'iui-sticky') have been converted into data attributes under the attribute name `data-iui-variant`. Instead of `classname = "iui-sticky"` it is now `data-iui-variant = "sticky"`.
+- `Avatar`: Class names have been altered: 'iui-user-icon' is now 'iui-avatar', 'iui-user-icon-list' is now 'iui-avatar-list', and 'iui-user-icon-count' is now 'iui-avatar-count'.
+
 
 ## Core
 
 ### Alert
-- 👁‍🗨 Sticky alert positioning changed from absolute to sticky. -now has spacing between the top and sides of the page.- ???????
 - 🆕 The previously deprecated property `onClick` has been removed and can no longer be used. Instead, use `clickableTextProps`.
 - Class names for alert status type (eg. 'iui-alert-informational', 'iui-alert-positive') have been converted into data attributes under the attribute name `data-iui-status`. Instead of `classname = "iui-alert-positive"` it is now `classname = "iui-alert" data-iui-status= "positive"`.
 - Class names for alert style type (eg. 'iui-sticky') have been converted into data attributes under the attribute name `data-iui-variant`. Instead of `classname = "iui-sticky"` it is now `data-iui-variant = "sticky"`.
-- 👁‍🗨 Alert visuals have changed to meet accessibility requirements. The orange color for warning needed to be changed to a dark color (brown), which wasn't pretty.
+- 👁‍🗨 Alert visuals have changed to meet accessibility requirements.
 
 ### Avatar
 - `UserIcon` has been deprecated in favor of `Avatar`.
