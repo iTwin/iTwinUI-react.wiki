@@ -15,78 +15,61 @@ This wiki page is to document all of the changes occurring to iTwinUI-react with
 
 
 ## Dependencies
-- iTwinUI-react v2 depends on iTwinUI-CSS v1 (“@itwin/itwinui-css”: “1.0.0”) and on the new iTwinUI variables package v1 (“@itwinui/itwinui-variables”: “1.0.0”). (??? Fill the correct version number, maybe put 1.x.x)
+- iTwinUI-react v2 (version 2) depends on iTwinUI-CSS v1 (version 1) (“@itwin/itwinui-css”: “1.x.x”) and on the new iTwinUI variables package v1 (version 1) (“@itwinui/itwinui-variables”: “1.x.x”).
 - The dependency for the icons package ("@itwin/itwinui-icons-react") has been removed. SVGs are now accessed through the "icons" folder in the "utils" folder.
 
-
 ## Variables
-SASS variables (in the format `$iui-variable-name`) have been replaced with CSS variables (in the format `--iui-variable-name`). Many of the variable names have been changed to better communicate their use. Additionally, some variables have been removed entirely, some new variables have been added, and some variables have significantly changed their usage and don't have one-to-one counterparts.
+SASS variables (in the format `$iui-variable-name`) have been replaced with CSS variables (in the format `--iui-variable-name`). Many of the variable names have been changed to better communicate their use. Additionally, some variables have been removed entirely, some new variables have been added, and some variables have significantly changed their usage and don't have one-to-one counterparts. Variables not mentioned have not changed names and only need to be converted from SASS to CSS.
 
-### Colors
 - `$iui-color-dataviz-*` have been removed as iTwinUI is not using these variables. To continue using the colors
 - `$iui-color-system-*` have been removed as iTwinUI is not using these variables. To continue using the colors, 
 - `$iui-baseline` has been removed. The closest variable is `--iui-size-s` (12px). Line height was also changed from 22px to 24px, so 12px would be half of line height.
 
-$iui-elevation-color > --iui-shadow-color
-- `$iui-elevation-0` > `--iui-shadow-0`
-- `$iui-elevation-2` > `--iui-shadow-1`
-- `$iui-elevation-4` > `--iui-shadow-2`
-- `$iui-elevation-8` > `--iui-shadow-3`
-- `$iui-elevation-16` > `--iui-shadow-4`
-- `$iui-elevation-24` > `--iui-shadow-5`
+- Elevation/Shadow Variables
+  - `$iui-elevation-0`   > `--iui-shadow-0`
+  - `$iui-elevation-2`   > `--iui-shadow-1`
+  - `$iui-elevation-4`   > `--iui-shadow-2`
+  - `$iui-elevation-8`   > `--iui-shadow-3`
+  - `$iui-elevation-16`  > `--iui-shadow-4`
+  - `$iui-elevation-24`  > `--iui-shadow-5`
+- Speed/Duration Variables
+  - $iui-speed-instant   > --iui-duration-0
+  - $iui-speed-fast      > --iui-duration-1
+  - $iui-speed           > --iui-duration-2
+  - $iui-speed-slow      > --iui-duration-3
+- Size Variables
+  - $iui-xxs   > --iui-size-3xs
+  - $iui-xs    > --iui-size-2xs
+  - $iui-s     > --iui-size-xs
+  - $iui-sm    > --iui-size-s
+  - $iui-m     > --iui-size-m
+  - $iui-l     > --iui-size-l
+  - $iui-xl    > --iui-size-xl
+  - $iui-xxl   > --iui-size-2xl
+  - $iui-3xl   > --iui-size-3xl
+- Border Radius Variables
+  - $iui-border-radius > --iui-border-radius-1
+- Component Variables
+  - $iui-component-offset has been removed. ??????replacement
+  - $iui-component-padding-vertical-small has been removed. ??????replacement
+  - $iui-component-padding-vertical-large has been removed. ????????replacement
+- Blur Variables
+  - $iui-blur-filter has been removed. ????????replacement
+- Typography
+  - $iui-sans        > --iui-font-sans
+  - $iui-monospace   > --iui-font-mono
+  - $iui-sans-fallback has been removed. ????????replacement
+  - $iui-font-family has been removed. ?????????replacement
+  - $iui-font-loaded-class has been removed. ?????????replacement
+  - Font Sizes
+    - $iui-font-size             > --iui-font-size-0
+    - $iui-font-size-small       > --iui-font-size-1
+    - $iui-font-size-leading     > --iui-font-size-2
+    - $iui-font-size-subheading  > --iui-font-size-3
+    - $iui-font-size-title       > --iui-font-size-4
+    - $iui-font-size-headline    > --iui-font-size-5
 
-$iui-speed-xxx > --iui-duration-xxx
-- $iui-speed-instant > --iui-duration-0
-- $iui-speed-fast > --iui-duration-1
-- $iui-speed > --iui-duration-2
-- $iui-speed-slow > --iui-duration-3
-
-$iui- > --iui-
-- $iui-xxs > --iui-size-3xs
-- $iui-xs > --iui-size-2xs
-- $iui-s > --iui-size-xs
-- $iui-sm > --iui-size-s
-- $iui-m > --iui-size-m
-- $iui-l > --iui-size-l
-- $iui-xl > --iui-size-xl
-- $iui-xxl > --iui-size-2xl
-- $iui-3xl > --iui-size-3xl
-
---Border Radius--
-- $iui-border-radius > --iui-border-radius-1
-- $iui-border-radius-round > --iui-border-radius-round (?????)
-
-$iui-component-offset has been removed, replace with ???
-
-$iui-component-height switched to css variable, no text change (??? mention?)
-
-$iui-component-padding-vertical-small and $iui-component-padding-vertical-large have been removed, replace with ???
-
-$iui-blur-filter has been removed, replace with ???
-
---Typography--
-
-$iui-sans-fallback has been removed, replace with  ???
-$iui-sans > --iui-font-sans
-$iui-monospace > --iui-font-mono
-$iui-font-family has been removed, replace with  ???
-
-$iui-font-weight-light - unchanged, css variable now
-$iui-font-weight-normal - unchanged, css variable now
-$iui-font-weight-semibold - unchanged, css variable now
-$iui-font-weight-bold - unchanged, css variable now
-
-$iui-font-size > --iui-font-size-0
-$iui-font-size-small > --iui-font-size-1
-$iui-font-size-leading > --iui-font-size-2
-$iui-font-size-subheading > --iui-font-size-3
-$iui-font-size-title > --iui-font-size-4
-$iui-font-size-headline > --iui-font-size-5
-
-$iui-font-loaded-class removed
-
---Theme--
-
+- Theming
 $iui-color-background-1 > --iui-color-background
 $iui-color-background-2 > --iui-color-background-backdrop
 $iui-color-background-3 > if you're using these as backgrounds, you should consider changing to use --iui-color-background
