@@ -28,32 +28,30 @@ SASS variables (in the format `$iui-variable-name`) have been replaced with CSS 
   - `$iui-color-background-3`   > No counterpart - if you're using these as backgrounds, you should consider changing to use `--iui-color-background`.
   - `$iui-color-background-4`   > No counterpart - if you're using this as a background, you should consider changing to use `--iui-color-background`.
   - `$iui-color-background-5`   > No counterpart - if you're using these as backgrounds, you should consider changing to use `--iui-color-background`.
-- Use `--iui-color-background-zebra` for zebra striping.
-- Use `--iui-color-background-hover` for the hover state for `$iui-color-background`.
-- Use `--iui-color-background-backdrop-hover` for the hover state for `$iui-color-background-backdrop`.
-- $iui-color-background-1-overlay  > --iui-color-background-hover
-- $iui-color-background-disabled   > --iui-color-background-disabled
-
-$iui-color-background-primary > could be either --iui-color-background-informational or --iui-color-background-accent (currently bentleys default for accent is the same as informational, but to introduce branding colors you should replace -accent)
-$iui-color-background-primary-overlay > --iui-color-background-accent-hover or --iui-color-background-informational-hover (see above description)
-$iui-color-background-positive-overlay > --iui-color-background-positive-hover
-$iui-color-background-warning-overlay > --iui-color-background-warning-hover
-$iui-color-background-negative-overlay > --iui-color-background-negative-hover
-
-New Variables
---iui-color-background-accent-muted
---iui-color-background-informational-muted
---iui-color-background-positive-muted
---iui-color-background-warning-muted
---iui-color-background-negative-muted
-
---iui-color-background-transparent-hover (used by borderless buttons for hover)
-
-$iui-text-color > --iui-color-text
-$iui-text-color-muted > --iui-color-text-muted
-$iui-text-color-placeholder > --iui-color-text-disabled (confusing, clarify???)
-
-  - New Theme Variables
+  - Use `--iui-color-background-zebra` for zebra striping.
+  - Use `--iui-color-background-hover` for the hover state for `$iui-color-background`.
+  - Use `--iui-color-background-backdrop-hover` for the hover state for `$iui-color-background-backdrop`.
+  - `$iui-color-background-1-overlay`  > `--iui-color-background-hover`
+  - `$iui-color-background-disabled`   > `--iui-color-background-disabled`
+  - `$iui-color-background-primary`           > `--iui-color-background-informational` or `--iui-color-background-accent`
+    - * Currently the default for 'accent' is the same as 'informational', but branding colors can be introduced by replacing `--iui-color-background-accent`
+  - `$iui-color-background-primary-overlay`   > `--iui-color-background-accent-hover` or `--iui-color-background-informational-hover`
+    - * Currently the default for 'accent' is the same as 'informational', but branding colors can be introduced by replacing `--iui-color-background-accent`
+  - `$iui-color-background-positive-overlay`  > `--iui-color-background-positive-hover`
+  - `$iui-color-background-warning-overlay`   > `--iui-color-background-warning-hover`
+  - `$iui-color-background-negative-overlay`  > `--iui-color-background-negative-hover`
+  - NEW Background Color Variables
+    - `--iui-color-background-accent-muted`
+    - `--iui-color-background-informational-muted`
+    - `--iui-color-background-positive-muted`
+    - `--iui-color-background-warning-muted`
+    - `--iui-color-background-negative-muted`
+  - `--iui-color-background-transparent-hover` (used by borderless buttons for hover)
+- Text Color Variables
+  - `$iui-text-color` > `--iui-color-text`
+  - `$iui-text-color-muted` > `--iui-color-text-muted`
+  - `$iui-text-color-placeholder` > --iui-color-text-disabled` (confusing, clarify???)
+  - NEW Text Color Variables
     - `--iui-color-text-hover`
     - `--iui-color-text-accent`
     - `--iui-color-text-accent-hover`
@@ -65,21 +63,18 @@ $iui-text-color-placeholder > --iui-color-text-disabled (confusing, clarify???)
     - `--iui-color-text-warning-hover`
     - `--iui-color-text-negative`
     - `--iui-color-text-negative-hover`
-    - 
-    - 
-
-$iui-icons-color > --iui-color-icon-muted
-$iui-icons-color-actionable > --iui-color-icon
-$iui-icons-color-actionable-hover > --iui-color-icon-hover
-
-`--iui-color-icon-muted-hover` * new variable
-
-$iui-icons-color-actionable-disabled > --iui-color-icon-disabled
-$iui-icons-color-primary > --iui-color-icon-accent or --iui-color-icon-informational
-$iui-icons-color-positive > --iui-color-icon-positive
-$iui-icons-color-warning > --iui-color-icon-warning
-$iui-icons-color-negative > --iui-color-icon-negative
-
+- Icons Color Variables
+  - `$iui-icons-color` > `--iui-color-icon-muted`
+  - `$iui-icons-color-actionable` > `--iui-color-icon`
+  - `$iui-icons-color-actionable-hover` > `--iui-color-icon-hover`
+  - `$iui-icons-color-actionable-disabled` > `--iui-color-icon-disabled`
+  - `$iui-icons-color-primary` > `--iui-color-icon-accent` or `--iui-color-icon-informational`
+  - `$iui-icons-color-positive` > `--iui-color-icon-positive`
+  - `$iui-icons-color-warning` > `--iui-color-icon-warning`
+  - `$iui-icons-color-negative` > `--iui-color-icon-negative`
+  - NEW Icons Color Variables
+    - `--iui-color-icon-muted-hover`
+- Foreground Color Variables
 $iui-color-foreground-accessory > --iui-color-white
 
 $iui-color-foreground-primary > --iui-color-icon or --iui-color-border or --iui-color-text-accent or --iui-color-text-informational (use relevant variable)
