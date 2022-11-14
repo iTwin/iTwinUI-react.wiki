@@ -14,7 +14,7 @@ This wiki page is to document all of the changes occurring to iTwinUI-react with
   - The high contrast themes (high contrast light and high contrast dark) meet [WCAG AAA contrast score](https://www.w3.org/WAI/WCAG2AAA-Conformance).
 
 ## Dependencies
-- iTwinUI-react v2 depends on iTwinUI-CSS v1 (“@itwin/itwinui-css”: “1.x.x”).
+- iTwinUI-react v2 depends on iTwinUI-CSS v1 (“@itwin/itwinui-css”: “1.x.x”) and on the illustrations package ("@itwin/itwinui-illustrations-react": "1.x.x") and the variables package ("@itwin/itwinui-variables": "1.x.x").
 - The dependency for the icons package ("@itwin/itwinui-icons-react") has been removed. SVGs are now accessed through the "icons" folder in the "utils" folder.
 
 # Components
@@ -33,6 +33,11 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
 ## Deprecations
 - `Header`
   - The property `userIcon` has been deprecated. Avatars (previously user icons) can now be part of the `actions` property list.
+- `ErrorPage` has been deprecated and is now called `NonIdealState`. Using `NonIdealState` instead of `ErrorPage` allows the client bundle to be smaller, as it doesn't have to import all of the images used in `ErrorPage`. Note that `NonIdealState` has been completely reworked to achieve this goal. Rather than using the property `errorType` to select what type of image to show, use the property `svg` to apply the image of your choosing.
+  - `ErrorPage` > `NonIdealState`
+  - `ErrorPageProps` > `NonIdealStateProps`
+  - `ErrorPageTypes` has been deprecated.
+  - `ErrorTypeTranslations` has been deprecated. 
 - `Tabs` (plural, container) - `HorizontalTabs` and `VerticalTabs` have been deprecated. Use `Tabs` with the appropriate properties.
   - `HorizontalTabs` > `Tabs` (defaults to horizontal, but can also use property `orientation = 'horizontal'`)
   - `VerticalTabs` > `Tabs` with property `orientation = 'vertical'`
@@ -73,6 +78,9 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
 - `Table`
   - Added property `isLoading` to table rows.
   - Added counter to paginated tables that shows how many rows have been selected if multi-selection mode is enabled.
+- `Tile`
+  - Added properties `status`, `isLoading`, and `isDisabled` to tile.
+
 
 
 
