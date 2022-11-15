@@ -1,21 +1,14 @@
-List of _planned_ breaking changes/features for the v2 release of iTwinUI-react:
+List of _planned_ breaking changes/features for the v3 release of iTwinUI-react:
+
+- Replace react-table-v7 with tanstack-table v8.
+- Replace tippy.js with floating-ui.
 
 - **Native element props**.
 Currently our components use a mix of extending native html attributes and providing individual props for them. Instead, we might want to expose a single prop for handling native attributes (similar to mui [`inputProps`](https://material-ui.com/api/text-field/#advanced-configuration)). This will also help in cases where we need to expose props for multiple elements in the same component.
 
-- **`HorizontalTabs` and `VerticalTabs`**.
-Here we need to rethink and improve the whole API.
+- **`Tabs`**.
   - split into separate components: `TabsWrapper`, `TabPanel`
   - rename `labels` or even accept as `children`
-  - both orientations should be removed and combined into a single `Tabs` component.
-
-- **`Table`** columns.
-Currently if you want to have a simple table, you need to wrap columns with a parent column. This was done by mistake and `Table` should accept columns list without parent column (see [#153](https://github.com/iTwin/iTwinUI-react/issues/153)).
-
-- **`Modal`** common props.
-Style and className are applied on different parts of modal (overlay and modal itself). Review and decide how we want those to work. Usually we apply both on the same element of the component.
-
-- **`Wizard` workflow diagram** should be a separate component.
 
 - **`HeaderButton`** properties `name` and `description` should be renamed as `name` property is existing in native `button` which we reuse types from. Can be `label` or `sublabel`. Up for discussion.
 
@@ -31,14 +24,9 @@ Style and className are applied on different parts of modal (overlay and modal i
 
 Components/props to rename (discussable):
 
-- **`UserIcon` → `Avatar`**.
-Also, it can be used not only for user icons, but also to display images of product. It's basically a circular container for any kind of image. https://csslayout.io/patterns/avatar/
-
 - **`MenuItem`** props: `badge` → `endIcon` and `icon` → `startIcon`.
 
-- **`Body` → `Paragraph`**. Current name is easily confused with html `body` element.
-
-- **`MenuItem`, `HorizontalTab` and other similar sub-components.** Many UI libs are placing sub-components under the main one e.g. `<Menu.Item .../>`.
+- **`MenuItem`, `Tab` and other similar sub-components.** Many UI libs are placing sub-components under the main one e.g. `<Menu.Item .../>`.
 
 - We have `translated-**` and `localization` props in different components, need to choose one of these.
 
