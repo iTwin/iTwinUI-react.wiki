@@ -76,10 +76,12 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
   - Class names for style type (eg. 'iui-cta', 'iui-high-visibility') have been converted into data attributes under the attribute name `data-iui-variant`. Instead of `classname = "iui-cta"` it is now `data-iui-variant = "cta"`.
   - Class names for button size (eg. 'iui-small') have been converted into data attributes under the attribute name `data-iui-size`. Instead of `classname = "iui-small"` it is now `data-iui-size= "small"`.
   - The class name for active buttons ('iui-active') has been converted into a data attribute under the attribute name `data-iui-active`. Instead of `classname = "iui-active"` it is now `data-iui-active = "true"`.
-- `Button`
-  - The class name "iui-button-label" has been removed from the `span` that surrounds a buttons's children.
-- `SplitButton`
-  - The html formatting has changed. Previously `SplitButton` was formatted with `<span> <div> <Button/> </div> <div> <DropdownMenu/> </div> </span>` but now the divs have been dropped so that the formatting is now `<span <Button/> <DropdownMenu/> </span>`.
+  - `Button`
+    - The class name "iui-button-label" has been removed from the `span` that surrounds a buttons's children.
+  - `SplitButton`
+    - The html formatting has changed. Previously `SplitButton` was formatted with `<span> <div> <Button/> </div> <div> <DropdownMenu/> </div> </span>` but now the divs have been dropped so that the formatting is now `<span <Button/> <DropdownMenu/> </span>`.
+- `Header`
+  - Class names for header size (eg. 'iui-slim') have been converted into data attributes under the attribute name `data-iui-size`. Instead of `classname = "iui-slim"` it is now `data-iui-size= "slim"`.
 
 ## Added Features
 - `Table`
