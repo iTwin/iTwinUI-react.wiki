@@ -67,23 +67,25 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
   - `WizardProps` > `StepperProps` or`WorkflowDiagramProps`
   - `WizardLocalization` > `StepperLocalization`
 
-## Significant Visual Changes
-- 👁‍🗨 `Alert`: Visuals have changed to meet accessibility requirements.
-- 👁‍🗨 `SideNavigation`: Visuals have changed around 
-- 👁‍🗨 `Table`, `Checkbox`, & `Tile`: Visual styling for disabled and loading are now the same across `Table`, `Checkbox`, and `Tile`.
-- 👁‍🗨 `Toast`: Visuals have changed.
-- 👁‍🗨 `Tree`: No longer transparent and has a background.
-
 ## Code Structure Changes
 - `Alert`
   - The html formatting has changed for the close button. Previously the close button was composed of an `IconButton`, but is now made with `<button/>`. Additionally, the icon now has the class name 'iui-alert-button-icon'.
 - `Button`
   - The class name "iui-button-label" has been removed from the `span` that surrounds a button's children.
   - `Button` no longer passes class names to `startIcon` and `endIcon`.
+- `Header`
+  - The html formatting has changed for the header's breadcrumbs. The breadcrumbs are now represented as `<li/>` and are surrounded by a container `<ol/>`.
 - `IconButton`
   - `IconButton` no longer passes class names to icon.
 - `SplitButton`
   - The html formatting has changed. Previously `SplitButton` was formatted with `<span> <div> <Button/> </div> <div> <DropdownMenu/> </div> </span>` but now the divs have been dropped so that the formatting is now `<span <Button/> <DropdownMenu/> </span>`.
+
+## Significant Visual Changes
+- 👁‍🗨 `Alert`: Visuals have changed to meet accessibility requirements.
+- 👁‍🗨 `SideNavigation`: Visuals have changed.
+- 👁‍🗨 `Table`, `Checkbox`, & `Tile`: Visual styling for disabled and loading are now the same across `Table`, `Checkbox`, and `Tile`.
+- 👁‍🗨 `Toast`: Visuals have changed.
+- 👁‍🗨 `Tree`: No longer transparent and has a background.
 
 ## Added Features
 - `Table`
@@ -109,18 +111,10 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
 
 
 
-### ComboBox & Select
+### ComboBoxMenu & Select
 - The virtualized combobox menu has had the max height (of 315) removed.
 - The virtualized combobox menu now applies a class name of 'iui-scroll' to the menu. This is also where class names can now be applied to the virtualized combobox menu.
-
-### SideNavigation
-- 👁‍🗨 more significant visual changes
 
 ### Toasts
 - toasts can be in different corners. Is it in this release of react? ?????? **** check for modal/dialog also
 
-### Input
-- "iui-textarea" is removed, now just "iui-input" class modifiers are using attributes *************
-
-### Textarea
-- now iui-input
