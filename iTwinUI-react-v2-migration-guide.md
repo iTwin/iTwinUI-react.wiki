@@ -29,6 +29,8 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
 - `Checkbox` and `Radio`
   - ❗ The previously deprecated property `checkmarkClassName` has been removed and can no longer be used. This is applied on the actual checkbox/radio `<input>` element. The checkmark has been moved into a pseudo-element.
   - ❗ The previously deprecated property `checkmarkStyle` has been removed and can no longer be used. This is applied on the actual checkbox/radio `<input>` element. The checkmark has been moved into a pseudo-element.
+- `Table`
+  - The formatting for the table header has changed. 
 
 ## Deprecations
 - `Header`
