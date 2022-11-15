@@ -1,3 +1,5 @@
+⚠️ _Note: This guide was written for iTwinUI-css 0.X and iTwinUI-react 1.X. We have since released iTwinUI-css 1.X and iTwinUI-react 2.X, which we recommend using instead. If that is not feasible, we recommend updating to the very last minor versions of each (i.e. `@itwin/itwinui-css@0.63.1` and `@itwin/itwinui-react@1.48.1`), as there will be no more changes made to them._
+
 ## Semver and iTwinUI
 
 At the time of writing, `@itwin/itwinui-css` is still pre-1.0 but `@itwin/itwinui-react` is at 1.X. Here's what this means in practice:
