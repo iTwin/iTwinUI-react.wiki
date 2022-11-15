@@ -73,6 +73,8 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
 - `Button`
   - The class name "iui-button-label" has been removed from the `span` that surrounds a button's children.
   - `Button` no longer passes class names to `startIcon` and `endIcon`.
+- ComboBox
+  - The virtualized combobox menu now applies a class name of 'iui-scroll' to the menu. This is also where class names can now be applied to the virtualized combobox menu.
 - `Header`
   - The html formatting has changed for the header's breadcrumbs. The breadcrumbs are now represented as `<li/>` and are surrounded by a container `<ol/>`.
 - `IconButton`
@@ -81,7 +83,7 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
   - The html formatting has changed. Previously `SplitButton` was formatted with `<span> <div> <Button/> </div> <div> <DropdownMenu/> </div> </span>` but now the divs have been dropped so that the formatting is now `<span <Button/> <DropdownMenu/> </span>`.
 
 ## Significant Visual Changes
-- 👁‍🗨 `Alert`: Visuals have changed to meet accessibility requirements.
+- 👁‍🗨 `Alert`: Visuals have changed to meet accessibility requirements. Sticky alert is now offset from top and sides of the window.
 - 👁‍🗨 `SideNavigation`: Visuals have changed.
 - 👁‍🗨 `Table`, `Checkbox`, & `Tile`: Visual styling for disabled and loading are now the same across `Table`, `Checkbox`, and `Tile`.
 - 👁‍🗨 `Toast`: Visuals have changed.
@@ -91,30 +93,6 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
 - `Table`
   - Added property `isLoading` to table rows.
   - Added counter to paginated tables that shows how many rows have been selected if multi-selection mode is enabled.
+  - Updated keyboard navigation support for sorting and filtering.
 - `Tile`
   - Added properties `status`, `isLoading`, and `isDisabled` to tile.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-### ComboBoxMenu & Select
-- The virtualized combobox menu has had the max height (of 315) removed.
-- The virtualized combobox menu now applies a class name of 'iui-scroll' to the menu. This is also where class names can now be applied to the virtualized combobox menu.
-
-### Toasts
-- toasts can be in different corners. Is it in this release of react? ?????? **** check for modal/dialog also
-
