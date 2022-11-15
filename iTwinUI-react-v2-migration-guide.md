@@ -1,6 +1,6 @@
 --------------------- EDITING - DO NOT EDIT ----------------------
 
-This wiki page is to document all of the changes occurring to iTwinUI-react with the upcoming version 2. This includes things like component name changes, component structure changes, visual changes, file renames and moves, and deprecation. You can see the changes made to iTwinUI (CSS) recently for CSS v1 at https://github.com/iTwin/iTwinUI/wiki/v1-Migration-guide.
+This wiki page is to document all of the changes occurring to iTwinUI-react with the upcoming version 2. This includes things like component name changes, component structure changes, visual changes, file renames and moves, and deprecation. You can see the changes made to iTwinUI (CSS) recently for CSS v1 at https://github.com/iTwin/iTwinUI/wiki/iTwinUI-v1-migration-guide. You can see the changes made to iTwinUI variables recently at https://github.com/iTwin/iTwinUI/wiki/iTwinUI-variables-v1-migration-guide.
 
 - 👁‍🗨 signifies a significant visual change
 - ❗ signifies a breaking change that must be updated by users
@@ -30,7 +30,9 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
   - ❗ The previously deprecated property `checkmarkClassName` has been removed and can no longer be used. This is applied on the actual checkbox/radio `<input>` element. The checkmark has been moved into a pseudo-element.
   - ❗ The previously deprecated property `checkmarkStyle` has been removed and can no longer be used. This is applied on the actual checkbox/radio `<input>` element. The checkmark has been moved into a pseudo-element.
 - `Table`
-  - The formatting for the table header has changed. 
+  - ❗ The formatting for the table header has changed. The first level header should be removed from a table's column definition.
+    - Previous format: `[{ Header: '', columns: [ ...columns info... ] }]`
+    - New format: `[ ...columns info... ]`
 
 ## Deprecations
 - `Header`
@@ -80,6 +82,9 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
   - The class name for active buttons ('iui-active') has been converted into a data attribute under the attribute name `data-iui-active`. Instead of `classname = "iui-active"` it is now `data-iui-active = "true"`.
   - `Button`
     - The class name "iui-button-label" has been removed from the `span` that surrounds a buttons's children.
+    - `Button` no longer passes class names to `startIcon` and `endIcon`.
+  - `IconButton`
+    - `IconButton` no longer passes class names to icon.
   - `SplitButton`
     - The html formatting has changed. Previously `SplitButton` was formatted with `<span> <div> <Button/> </div> <div> <DropdownMenu/> </div> </span>` but now the divs have been dropped so that the formatting is now `<span <Button/> <DropdownMenu/> </span>`.
 - `Header`
