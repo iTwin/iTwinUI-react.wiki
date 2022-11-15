@@ -46,6 +46,8 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
   - `HorizontalTabs` > `Tabs` (defaults to horizontal, but can also use property `orientation = 'horizontal'`)
   - `VerticalTabs` > `Tabs` with property `orientation = 'vertical'`
   - `HorizontalTabsProps` and `VerticalTabsProps` > `TabsProps`
+- Theming
+  - `ownerDocument` has been deprecated from `ThemeOptions`. Render `ThemeProvider` in the correct document instead.
 - Typography - Several text components have been deprecated. Use `Text` with the appropriate properties.
   - `Headline` > `Text` with property `variant = 'headline'`
   - `Title` > `Text` with property `variant = 'title'`
@@ -74,21 +76,14 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
 
 ## Code Structure Changes
 - `Alert`
-  - Class names for alert status type (eg. 'iui-alert-informational', 'iui-alert-positive') have been converted into data attributes under the attribute name `data-iui-status`. Instead of `classname = "iui-alert-positive"` it is now `classname = "iui-alert" data-iui-status= "positive"`.
-  - Class names for alert style type (eg. 'iui-sticky') have been converted into data attributes under the attribute name `data-iui-variant`. Instead of `classname = "iui-sticky"` it is now `data-iui-variant = "sticky"`.
-- Buttons - the following points can apply to multiple types of buttons
-  - Class names for style type (eg. 'iui-cta', 'iui-high-visibility') have been converted into data attributes under the attribute name `data-iui-variant`. Instead of `classname = "iui-cta"` it is now `data-iui-variant = "cta"`.
-  - Class names for button size (eg. 'iui-small') have been converted into data attributes under the attribute name `data-iui-size`. Instead of `classname = "iui-small"` it is now `data-iui-size= "small"`.
-  - The class name for active buttons ('iui-active') has been converted into a data attribute under the attribute name `data-iui-active`. Instead of `classname = "iui-active"` it is now `data-iui-active = "true"`.
-  - `Button`
-    - The class name "iui-button-label" has been removed from the `span` that surrounds a buttons's children.
-    - `Button` no longer passes class names to `startIcon` and `endIcon`.
-  - `IconButton`
-    - `IconButton` no longer passes class names to icon.
-  - `SplitButton`
-    - The html formatting has changed. Previously `SplitButton` was formatted with `<span> <div> <Button/> </div> <div> <DropdownMenu/> </div> </span>` but now the divs have been dropped so that the formatting is now `<span <Button/> <DropdownMenu/> </span>`.
-- `Header`
-  - Class names for header size (eg. 'iui-slim') have been converted into data attributes under the attribute name `data-iui-size`. Instead of `classname = "iui-slim"` it is now `data-iui-size= "slim"`.
+  - The html formatting has changed for the close button. Previously the close button was composed of an `IconButton`, but is now made with `<button/>`. Additionally, the icon now has the class name 'iui-alert-button-icon'.
+- `Button`
+  - The class name "iui-button-label" has been removed from the `span` that surrounds a button's children.
+  - `Button` no longer passes class names to `startIcon` and `endIcon`.
+- `IconButton`
+  - `IconButton` no longer passes class names to icon.
+- `SplitButton`
+  - The html formatting has changed. Previously `SplitButton` was formatted with `<span> <div> <Button/> </div> <div> <DropdownMenu/> </div> </span>` but now the divs have been dropped so that the formatting is now `<span <Button/> <DropdownMenu/> </span>`.
 
 ## Added Features
 - `Table`
@@ -114,39 +109,18 @@ To see examples of the components, visit the [storybook page](https://itwin.gith
 
 
 
-
-
-### ComboBox
+### ComboBox & Select
 - The virtualized combobox menu has had the max height (of 315) removed.
 - The virtualized combobox menu now applies a class name of 'iui-scroll' to the menu. This is also where class names can now be applied to the virtualized combobox menu.
-
-
-### ErrorPage
-- react changes, html changes ****
-- deprecated, now called non ideal state
-
-### Modal
-- dialog???
 
 ### SideNavigation
 - 👁‍🗨 more significant visual changes
 
-### Tile
-- status ******
-- isloading ******
-- isdisabled ******
-
 ### Toasts
 - toasts can be in different corners. Is it in this release of react? ?????? **** check for modal/dialog also
 
-
-### Text
-- deprecation/consolidation **************
-
-
 ### Input
 - "iui-textarea" is removed, now just "iui-input" class modifiers are using attributes *************
-
 
 ### Textarea
 - now iui-input
