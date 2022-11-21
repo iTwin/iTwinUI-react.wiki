@@ -20,6 +20,8 @@ Currently our components use a mix of extending native html attributes and provi
 
 - **`Tile`** - instead of props for everything, we should have composition like `Carousel` is done. Also,
 
+- **`Table`** - `onSelect` and `onExpand` should have currently selected/expanded row like in multi select `onChange?: (value: T, event: SelectValueChangeEvent) => void;`
+
 ---
 
 Components/props to rename (discussable):
