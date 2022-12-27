@@ -1,3 +1,8 @@
+| ⚠️ Note: This page has moved to https://github.com/iTwin/iTwinUI/wiki/Version-conflicts |
+| --- |
+
+---
+
 ⚠️ _Note: This guide was written for iTwinUI-css 0.X and iTwinUI-react 1.X. We have since released iTwinUI-css 1.X and iTwinUI-react 2.X, which we recommend using instead. If that is not feasible, we recommend updating to the very last minor versions of each (i.e. `@itwin/itwinui-css@0.63.1` and `@itwin/itwinui-react@1.48.1`), as there will be no more changes made to them._
 
 ## Semver and iTwinUI
